@@ -1,0 +1,17 @@
+run_id,label,code_version,split,seed,me,opponent,me_side,end,result,end_reason,ticks,me_score,opp_score,score_diff,me_captures,me_captured,me_points,opp_points,me_rescues,opp_rescues,first_capture_tick,act_PURSUE,act_INTERCEPT,act_SEARCH,act_COLLECT,act_RESCUE,act_EVADE,audit_ok,trace_hash
+20261129-000450,dev-rush,evaluation@742399b|MyCommander:74e7becb,custom,20261116,rush,rescue,A,A_WIN,WIN,TICK_LIMIT_SCORE,360,64,59,5,7,6,32,26,6,7,36,,,,,,,true,fb053492f1532e9d
+20261129-000450,dev-rush,evaluation@742399b|MyCommander:74e7becb,custom,20261116,rush,rescue,B,A_WIN,LOSS,TICK_LIMIT_SCORE,360,149,187,-38,50,5,34,27,5,50,36,,,,,,,true,903382c00664af29
+20261129-000450,dev-rush,evaluation@742399b|MyCommander:74e7becb,custom,7,rush,rescue,A,B_WIN,LOSS,TICK_LIMIT_SCORE,360,62,66,-4,3,11,23,35,10,2,51,,,,,,,true,9fdeb8958c464046
+20261129-000450,dev-rush,evaluation@742399b|MyCommander:74e7becb,custom,7,rush,rescue,B,A_WIN,LOSS,TICK_LIMIT_SCORE,360,61,66,-5,5,8,27,35,8,5,51,,,,,,,true,054de25da2aaddf4
+20261129-000450,dev-rush,evaluation@742399b|MyCommander:74e7becb,custom,8,rush,rescue,A,B_WIN,LOSS,TICK_LIMIT_SCORE,360,61,65,-4,6,3,40,41,3,6,54,,,,,,,true,1f9ffdf220811ef0
+20261129-000450,dev-rush,evaluation@742399b|MyCommander:74e7becb,custom,8,rush,rescue,B,DRAW,DRAW,TICK_LIMIT_TIE,360,63,63,0,4,6,40,36,5,4,54,,,,,,,true,b887f4807ba475b0
+20261129-000450,dev-rush,evaluation@742399b|MyCommander:74e7becb,custom,9,rush,rescue,A,B_WIN,LOSS,TICK_LIMIT_SCORE,360,52,63,-11,5,0,42,48,0,5,40,,,,,,,true,d282d162e500ceba
+20261129-000450,dev-rush,evaluation@742399b|MyCommander:74e7becb,custom,9,rush,rescue,B,B_WIN,WIN,TICK_LIMIT_SCORE,360,76,58,18,4,8,41,33,8,3,40,,,,,,,true,cb59bab5d9fee65d
+20261129-000450,dev-rush,evaluation@742399b|MyCommander:74e7becb,custom,11,rush,rescue,A,A_WIN,WIN,TICK_LIMIT_SCORE,360,32,30,2,7,1,15,7,1,7,40,,,,,,,true,1ca20b8e8685eab8
+20261129-000450,dev-rush,evaluation@742399b|MyCommander:74e7becb,custom,11,rush,rescue,B,B_WIN,WIN,TICK_LIMIT_SCORE,360,34,28,6,3,5,7,15,5,1,40,,,,,,,true,ebc8302228a31998
+20261129-000450,dev-rush,evaluation@742399b|MyCommander:74e7becb,custom,15,rush,rescue,A,A_WIN,WIN,TICK_LIMIT_SCORE,360,30,26,4,0,2,24,22,2,0,28,,,,,,,true,29187e82ca06c7e0
+20261129-000450,dev-rush,evaluation@742399b|MyCommander:74e7becb,custom,15,rush,rescue,B,A_WIN,LOSS,ALL_JAILED,258,29,46,-17,1,6,18,22,3,1,28,,,,,,,true,29e0e4d87fd76667
+20261129-000450,dev-rush,evaluation@742399b|MyCommander:74e7becb,custom,21,rush,rescue,A,B_WIN,LOSS,TICK_LIMIT_SCORE,360,85,86,-1,16,10,20,21,10,15,42,,,,,,,true,6d5dd00d3e02df0d
+20261129-000450,dev-rush,evaluation@742399b|MyCommander:74e7becb,custom,21,rush,rescue,B,B_WIN,WIN,TICK_LIMIT_SCORE,360,75,61,14,9,5,39,27,5,8,42,,,,,,,true,599e5cf866aa6a0e
+20261129-000450,dev-rush,evaluation@742399b|MyCommander:74e7becb,custom,42,rush,rescue,A,B_WIN,LOSS,TICK_LIMIT_SCORE,360,36,52,-16,5,3,17,31,3,5,86,,,,,,,true,0b5889436e7dd2cf
+20261129-000450,dev-rush,evaluation@742399b|MyCommander:74e7becb,custom,42,rush,rescue,B,B_WIN,WIN,TICK_LIMIT_SCORE,360,56,39,17,3,8,26,14,8,3,86,,,,,,,true,ffe70ecf8b264c94

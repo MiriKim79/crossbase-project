@@ -1,0 +1,5 @@
+run_id,label,code_version,me,opponent,me_side,games,wins,draws,losses,win_rate,avg_me_score,avg_opp_score,avg_score_diff,all_jailed_wins,score_wins,all_jailed_losses,score_losses,avg_ticks,avg_me_captures,avg_me_captured,avg_me_points,avg_me_rescues
+20261129-000439,repro-serial,evaluation@742399b|MyCommander:74e7becb,student,rush,A,1,0,0,1,0.000,41.000,45.000,-4.000,0,0,0,1,360.000,3.000,4.000,23.000,4.000
+20261129-000439,repro-serial,evaluation@742399b|MyCommander:74e7becb,student,rush,B,1,0,0,1,0.000,53.000,86.000,-33.000,0,0,0,1,360.000,7.000,6.000,18.000,6.000
+20261129-000439,repro-serial,evaluation@742399b|MyCommander:74e7becb,student,rush,ALL,2,0,0,2,0.000,47.000,65.500,-18.500,0,0,0,2,360.000,5.000,5.000,20.500,5.000
+20261129-000439,repro-serial,evaluation@742399b|MyCommander:74e7becb,student,ALL,ALL,2,0,0,2,0.000,47.000,65.500,-18.500,0,0,0,2,360.000,5.000,5.000,20.500,5.000

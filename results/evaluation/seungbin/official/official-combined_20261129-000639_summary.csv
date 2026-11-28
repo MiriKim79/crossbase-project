@@ -1,0 +1,11 @@
+run_id,label,code_version,me,opponent,me_side,games,wins,draws,losses,win_rate,avg_me_score,avg_opp_score,avg_score_diff,all_jailed_wins,score_wins,all_jailed_losses,score_losses,avg_ticks,avg_me_captures,avg_me_captured,avg_me_points,avg_me_rescues
+20261129-000639,official-combined,evaluation@742399b|MyCommander:74e7becb,combined,pressure,A,8,3,0,5,0.375,54.125,59.250,-5.125,0,3,2,3,314.375,6.375,6.375,23.750,5.625
+20261129-000639,official-combined,evaluation@742399b|MyCommander:74e7becb,combined,pressure,B,8,5,0,3,0.625,45.125,42.125,3.000,1,4,1,2,296.500,4.625,4.875,21.625,4.250
+20261129-000639,official-combined,evaluation@742399b|MyCommander:74e7becb,combined,pressure,ALL,16,8,0,8,0.500,49.625,50.688,-1.063,1,7,3,5,305.438,5.500,5.625,22.688,4.938
+20261129-000639,official-combined,evaluation@742399b|MyCommander:74e7becb,combined,rush,A,8,0,0,8,0.000,53.875,70.375,-16.500,0,0,1,7,349.500,7.750,6.125,20.750,5.625
+20261129-000639,official-combined,evaluation@742399b|MyCommander:74e7becb,combined,rush,B,8,3,0,5,0.375,51.250,61.500,-10.250,1,2,1,4,322.250,5.875,5.250,23.000,4.750
+20261129-000639,official-combined,evaluation@742399b|MyCommander:74e7becb,combined,rush,ALL,16,3,0,13,0.188,52.563,65.938,-13.375,1,2,2,11,335.875,6.813,5.688,21.875,5.188
+20261129-000639,official-combined,evaluation@742399b|MyCommander:74e7becb,combined,rescue,A,8,1,0,7,0.125,51.000,63.375,-12.375,1,0,1,6,344.875,8.625,4.375,20.250,4.000
+20261129-000639,official-combined,evaluation@742399b|MyCommander:74e7becb,combined,rescue,B,8,2,0,6,0.250,48.625,58.250,-9.625,0,2,0,6,360.000,5.375,5.000,23.250,4.750
+20261129-000639,official-combined,evaluation@742399b|MyCommander:74e7becb,combined,rescue,ALL,16,3,0,13,0.188,49.813,60.813,-11.000,1,2,1,12,352.438,7.000,4.688,21.750,4.375
+20261129-000639,official-combined,evaluation@742399b|MyCommander:74e7becb,combined,ALL,ALL,48,14,0,34,0.292,50.667,59.146,-8.479,3,11,6,28,331.250,6.438,5.333,22.104,4.833

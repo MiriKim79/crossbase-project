@@ -1,0 +1,57 @@
+run 20261129-000639 | evaluation@742399b|MyCommander:74e7becb | 48 matches | seeds=custom(8) threads=4
+seed=1166606310 combined(A) vs pressure: WIN 69:64 tick=360 TICK_LIMIT_SCORE
+seed=1166606310 combined(B) vs pressure: WIN 50:48 tick=360 TICK_LIMIT_SCORE
+seed=340094679 combined(A) vs pressure: LOSS 44:51 tick=203 ALL_JAILED
+seed=340094679 combined(B) vs pressure: WIN 32:19 tick=87 ALL_JAILED
+seed=1700106527 combined(A) vs pressure: LOSS 64:76 tick=360 TICK_LIMIT_SCORE
+seed=1700106527 combined(B) vs pressure: WIN 66:64 tick=360 TICK_LIMIT_SCORE
+seed=577322294 combined(A) vs pressure: WIN 62:61 tick=360 TICK_LIMIT_SCORE
+seed=577322294 combined(B) vs pressure: LOSS 5:18 tick=360 TICK_LIMIT_SCORE
+seed=166500606 combined(A) vs pressure: LOSS 58:72 tick=360 TICK_LIMIT_SCORE
+seed=166500606 combined(B) vs pressure: WIN 56:42 tick=360 TICK_LIMIT_SCORE
+seed=106202069 combined(A) vs pressure: LOSS 56:61 tick=360 TICK_LIMIT_SCORE
+seed=106202069 combined(B) vs pressure: WIN 75:48 tick=360 TICK_LIMIT_SCORE
+seed=1702301423 combined(A) vs pressure: WIN 62:55 tick=360 TICK_LIMIT_SCORE
+seed=1702301423 combined(B) vs pressure: LOSS 66:74 tick=360 TICK_LIMIT_SCORE
+seed=1991201593 combined(A) vs pressure: LOSS 18:34 tick=152 ALL_JAILED
+seed=1991201593 combined(B) vs pressure: LOSS 11:24 tick=125 ALL_JAILED
+seed=1166606310 combined(A) vs rush: LOSS 46:66 tick=360 TICK_LIMIT_SCORE
+seed=1166606310 combined(B) vs rush: LOSS 25:50 tick=177 ALL_JAILED
+seed=340094679 combined(A) vs rush: LOSS 63:69 tick=360 TICK_LIMIT_SCORE
+seed=340094679 combined(B) vs rush: LOSS 74:100 tick=360 TICK_LIMIT_SCORE
+seed=1700106527 combined(A) vs rush: LOSS 68:90 tick=360 TICK_LIMIT_SCORE
+seed=1700106527 combined(B) vs rush: LOSS 36:48 tick=360 TICK_LIMIT_SCORE
+seed=577322294 combined(A) vs rush: LOSS 39:86 tick=276 ALL_JAILED
+seed=577322294 combined(B) vs rush: LOSS 36:52 tick=360 TICK_LIMIT_SCORE
+seed=166500606 combined(A) vs rush: LOSS 86:92 tick=360 TICK_LIMIT_SCORE
+seed=166500606 combined(B) vs rush: WIN 49:44 tick=241 ALL_JAILED
+seed=106202069 combined(A) vs rush: LOSS 37:47 tick=360 TICK_LIMIT_SCORE
+seed=106202069 combined(B) vs rush: WIN 67:64 tick=360 TICK_LIMIT_SCORE
+seed=1702301423 combined(A) vs rush: LOSS 32:43 tick=360 TICK_LIMIT_SCORE
+seed=1702301423 combined(B) vs rush: LOSS 47:60 tick=360 TICK_LIMIT_SCORE
+seed=1991201593 combined(A) vs rush: LOSS 60:70 tick=360 TICK_LIMIT_SCORE
+seed=1991201593 combined(B) vs rush: WIN 76:74 tick=360 TICK_LIMIT_SCORE
+seed=1166606310 combined(A) vs rescue: LOSS 44:66 tick=360 TICK_LIMIT_SCORE
+seed=1166606310 combined(B) vs rescue: LOSS 54:65 tick=360 TICK_LIMIT_SCORE
+seed=340094679 combined(A) vs rescue: LOSS 43:44 tick=360 TICK_LIMIT_SCORE
+seed=340094679 combined(B) vs rescue: LOSS 52:62 tick=360 TICK_LIMIT_SCORE
+seed=1700106527 combined(A) vs rescue: LOSS 63:76 tick=360 TICK_LIMIT_SCORE
+seed=1700106527 combined(B) vs rescue: LOSS 31:49 tick=360 TICK_LIMIT_SCORE
+seed=577322294 combined(A) vs rescue: LOSS 39:86 tick=276 ALL_JAILED
+seed=577322294 combined(B) vs rescue: LOSS 38:65 tick=360 TICK_LIMIT_SCORE
+seed=166500606 combined(A) vs rescue: WIN 93:71 tick=323 ALL_JAILED
+seed=166500606 combined(B) vs rescue: LOSS 43:69 tick=360 TICK_LIMIT_SCORE
+seed=106202069 combined(A) vs rescue: LOSS 41:61 tick=360 TICK_LIMIT_SCORE
+seed=106202069 combined(B) vs rescue: LOSS 60:66 tick=360 TICK_LIMIT_SCORE
+seed=1702301423 combined(A) vs rescue: LOSS 41:50 tick=360 TICK_LIMIT_SCORE
+seed=1702301423 combined(B) vs rescue: WIN 42:37 tick=360 TICK_LIMIT_SCORE
+seed=1991201593 combined(A) vs rescue: LOSS 44:53 tick=360 TICK_LIMIT_SCORE
+seed=1991201593 combined(B) vs rescue: WIN 69:53 tick=360 TICK_LIMIT_SCORE
+
+opponent   games  win draw loss win_rate   me_avg  opp_avg  diff_avg
+pressure      16    8    0    8    0.500    49.63    50.69     -1.06
+rush          16    3    0   13    0.188    52.56    65.94    -13.38
+rescue        16    3    0   13    0.188    49.81    60.81    -11.00
+ALL           48   14    0   34    0.292    50.67    59.15     -8.48
+Saved: results\evaluation\seungbin\official\official-combined_20261129-000639_matches.csv
+       results\evaluation\seungbin\official\official-combined_20261129-000639_summary.csv

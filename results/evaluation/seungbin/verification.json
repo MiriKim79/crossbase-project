@@ -1,0 +1,27 @@
+{
+  "author": "정승빈",
+  "tool_selftest": "PASS: 7 checks",
+  "initial_state": "PASS: 2 seeds x A/B against rush",
+  "server_tests_pass_lines": 116,
+  "server_tests_exit_code": 0,
+  "parallel_trace_comparison": "PASS: 2 games",
+  "raw_main_matches": 480,
+  "score_audits_passed": 480,
+  "baseline_student_identical": {
+    "dev": 64,
+    "official": 64
+  },
+  "java_source_fingerprints_unchanged": true,
+  "all_match_ticks_between_1_and_360": true,
+  "movement_loop_absence": "Not exhaustively verified",
+  "ui": {
+    "seed": 7,
+    "side_A": "student",
+    "side_B": "rush",
+    "tick": 17,
+    "score": [
+      4,
+      4
+    ]
+  }
+}
