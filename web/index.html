@@ -1,0 +1,88 @@
+<!doctype html><html lang="ko"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>교차 기지 | C-Lab</title><link rel="stylesheet" href="/style.css"></head><body>
+<main>
+<header><div class="identity"><span class="sigil">X</span><div><div class="eyebrow">C-LAB / PROJECT 03 · 전략 비교 시연판</div><h1>교차 기지<span> CROSSBASE</span></h1></div></div><div class="topstatus" id="status" role="status">경기 서버 연결 중</div></header>
+<section class="scoreboard" aria-label="경기 점수"><div class="score a"><small>A팀 / 청록</small><strong id="scoreA">0</strong><span id="aliveA">도망자 3 / 3</span></div><div class="clock"><small id="phase">경기 준비</small><strong id="time">03:00</strong><span id="tick">0 / 360 틱</span></div><div class="score b"><small>B팀 / 호박</small><strong id="scoreB">0</strong><span id="aliveB">도망자 3 / 3</span></div></section>
+<div class="layout"><section class="stage" aria-label="3D 관전 화면">
+<nav class="spectator-toolbar" aria-label="관전 화면 선택">
+  <div id="modes" class="mode-switch">
+    <button type="button" data-view="overview" aria-pressed="true">전체 맵</button>
+    <button type="button" data-view="grid" aria-pressed="false">분할 관전</button>
+    <button type="button" data-view="cctvAll" aria-pressed="false">전체 CCTV</button>
+  </div>
+  <div id="splitModes" class="mode-switch split-switch" aria-label="분할 방식" hidden>
+    <button type="button" data-split="teams" aria-pressed="true">A·B팀 비교</button>
+    <button type="button" data-split="cameras" aria-pressed="false">CCTV · 1인칭</button>
+  </div>
+  <div class="mode-switch map-floor" id="floorRow" role="group" aria-label="맵 층 필터">
+    <button type="button" data-floor="0" aria-pressed="false">1층만</button>
+    <button type="button" data-floor="1" aria-pressed="false">2층만</button>
+    <button type="button" data-floor="both" aria-pressed="true">전체보기</button>
+  </div>
+  <div id="visionOverlayControl" class="vision-overlay-control" hidden>
+    <label><input type="checkbox" id="teamVisionToggle" aria-describedby="visionOverlayUnavailable"> 팀별 시야 색칠</label>
+    <span id="visionOverlayUnavailable" class="vision-overlay-note" hidden>전체 정보에서 사용</span>
+    <span id="visionOverlayLegend" class="vision-overlay-legend" aria-label="공개 범례" hidden>
+      <span><i class="vision-sample vision-a"></i>A팀</span><span><i class="vision-sample vision-b"></i>B팀</span><span><i class="vision-sample vision-ab"></i>양 팀</span>
+    </span>
+  </div>
+  <span id="layoutHint">1·2층 전체를 한눈에</span>
+</nav>
+<div id="viewport" data-layout="overview" tabindex="0">
+<div id="teamGrid" class="view-grid team-grid" aria-label="A팀과 B팀의 현재 시야" hidden>
+  <section class="view-tile team-tile team-a"><div class="tile-bar"><span class="tile-name"><b>A</b> A팀 시야</span></div><div id="teamAView" class="tile-surface"></div></section>
+  <section class="view-tile team-tile team-b"><div class="tile-bar"><span class="tile-name"><b>B</b> B팀 시야</span></div><div id="teamBView" class="tile-surface"></div></section>
+</div>
+<div id="viewGrid" class="view-grid" aria-label="동일 경기의 동시 화면" hidden>
+  <section class="view-tile tile-cctv">
+    <div class="tile-bar"><span class="tile-name"><b>01</b> CCTV</span><select id="cameraSelect" aria-label="CCTV 카메라 선택"></select><button type="button" id="ptzToggle" aria-pressed="false" hidden>화면 제어</button></div>
+    <div id="cctvView" class="tile-surface"><span id="cctvMeta" class="tile-meta"></span><div id="ptzPad" class="ptz-pad" role="group" aria-label="CCTV 화면 이동과 확대" hidden><button type="button" data-ptz="left" aria-label="화면 왼쪽 보기">←</button><button type="button" data-ptz="up" aria-label="화면 위 보기">↑</button><button type="button" data-ptz="down" aria-label="화면 아래 보기">↓</button><button type="button" data-ptz="right" aria-label="화면 오른쪽 보기">→</button><button type="button" data-ptz="in" aria-label="확대">＋</button><button type="button" data-ptz="out" aria-label="축소">−</button><button type="button" data-ptz="home">원위치</button></div></div>
+  </section>
+  <section class="view-tile tile-seeker">
+    <div class="tile-bar"><span class="tile-name"><b>02</b> 술래 1인칭</span><select id="seekerSelect" aria-label="관전할 술래 선택"></select></div>
+    <div id="seekerView" class="tile-surface" data-pov="seeker" tabindex="0" aria-label="술래 시점, 드래그로 회전"><span id="seekerMeta" class="tile-meta"></span></div>
+  </section>
+  <section class="view-tile tile-runner">
+    <div class="tile-bar"><span class="tile-name"><b>03</b> 도망자 1인칭</span><select id="runnerSelect" aria-label="관전할 도망자 선택"></select></div>
+    <div id="runnerView" class="tile-surface" data-pov="runner" tabindex="0" aria-label="도망자 시점, 드래그로 회전"><span id="runnerMeta" class="tile-meta"></span></div>
+  </section>
+</div>
+<div id="cctvWall" class="cctv-wall" role="group" aria-label="전체 CCTV 시점 · 같은 경기와 현재 틱에 동기화" hidden></div>
+<div class="feed"><i></i><span id="feed">경기장 관전</span></div><div class="result" id="result" hidden></div><div id="hint" class="hint">드래그로 회전 · 휠로 확대</div><div class="touch" id="touch" hidden><button data-m="0,-1,0" aria-label="위로 이동">↑</button><div><button data-m="-1,0,0" aria-label="왼쪽 이동">←</button><button data-m="0,1,0" aria-label="아래로 이동">↓</button><button data-m="1,0,0" aria-label="오른쪽 이동">→</button></div><button data-action="stairs">계단</button></div></div>
+<div class="transport">
+  <button id="play" class="primary">▶ 시작</button>
+  <label class="speed">속도 <select id="speed"><option value=".5">0.5×</option><option value="1">1×</option><option value="2" selected>2×</option><option value="4">4×</option></select></label>
+</div>
+<div id="teamCards" class="team-cards" aria-label="각 팀의 실제 봇 관측과 이동 명령" hidden>
+  <details class="team-card team-a"><summary><b>A팀</b><span id="teamASummary">아직 봇이 판단하지 않았습니다.</span></summary><div id="teamAReport" class="team-report"></div></details>
+  <details class="team-card team-b"><summary><b>B팀</b><span id="teamBSummary">아직 봇이 판단하지 않았습니다.</span></summary><div id="teamBReport" class="team-report"></div></details>
+</div>
+</section>
+<aside>
+  <section class="panel"><h2><span>경기</span></h2>
+   <div class="match-profile"><b id="activeA">A팀</b><span>vs</span><b id="activeB">B팀</b></div>
+   <button type="button" id="reset" class="new-match">새 경기 준비</button>
+   <p id="currentSeed" class="note"></p>
+  </section>
+  <section class="panel events"><h2><span>최근 경기 기록</span></h2><ol id="events"><li>경기 시작을 기다리는 중</li></ol></section>
+  <details class="panel advanced"><summary>고급 보기 · 리플레이</summary>
+   <label class="row" id="visionRow">정보 <select id="vision"><option value="all">관전자 · 전체 정보</option><option value="0">A팀 정보</option><option value="1">B팀 정보</option></select></label>
+   <div class="row buttons"><button id="step">한 틱 진행</button><button id="save">리플레이 저장</button><button id="open">불러오기</button><input type="file" id="file" accept=".json,application/json" hidden></div>
+   <label class="row"><span>재생 위치</span><input id="scrub" aria-label="재생 위치" type="range" min="0" max="0" value="0"></label>
+  </details>
+</aside></div>
+<dialog id="setup" aria-labelledby="setupTitle">
+  <div class="setup-content">
+    <p class="eyebrow">C-LAB · CROSSBASE</p><h2 id="setupTitle">경기 준비</h2>
+    <p class="setup-intro">팀마다 전략 판단 알고리즘을 먼저 고르고 경기 시작을 누르세요. 실제 추격·포위·탐색 등 행동은 경기 중 상황에 따라 바뀝니다.</p>
+    <label class="row">참가 <select id="player"><option value="-1">AI 경기 관전</option></select></label>
+    <div class="setup-teams">
+      <label class="row team-a">A팀 판단 알고리즘 <select id="botA" aria-label="A팀 판단 알고리즘" disabled></select></label>
+      <label class="row team-b">B팀 판단 알고리즘 <select id="botB" aria-label="B팀 판단 알고리즘" disabled></select></label>
+    </div>
+    <details class="setup-advanced"><summary>고급 설정</summary><label class="row">시드 <input id="seed" type="number" value="20261116" step="1"></label></details>
+    <p id="setupError" role="alert" hidden></p>
+    <div class="setup-actions"><button type="button" id="setupClose">닫기</button><button type="button" id="setupStart" class="primary" disabled>경기 시작</button></div>
+  </div>
+</dialog>
+<footer>포인트 +1 · 포획 +5 · 구출 시 상대 점수 최대 3점 이전 · 제한 180초</footer></main>
+<noscript>이 게임에는 JavaScript가 필요합니다.</noscript><script type="module" src="/game.mjs"></script></body></html>
