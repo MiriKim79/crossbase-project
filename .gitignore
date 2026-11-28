@@ -13,6 +13,9 @@ hs_err_pid*
 *.swp
 *~
 
+# 자동 실험 임시 결과 (기본 출력 위치). 공유할 공식 CSV는 --out=results/evaluation/official 등 다른 경로에 저장
+results/evaluation/runs/
+
 # 로그 및 캐시
 *.log
 logs/

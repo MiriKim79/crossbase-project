@@ -81,12 +81,14 @@ sh START-Mac-Linux.sh
 Crossbase-3D/
 ├── README.md
 ├── .gitignore
+├── .gitattributes           # 줄바꿈 규칙 (*.sh는 LF)
 ├── START-Windows.bat        # Windows 실행 (server/run.bat 호출)
 ├── START-Mac-Linux.sh       # macOS/Linux 실행 (server/run.sh 호출)
 ├── docs/                    # 협업 문서와 작성 양식
 │   ├── roles.md
 │   ├── strategy-template.md
-│   └── experiment-template.md
+│   ├── experiment-template.md
+│   └── automation.md        # 자동 실험 도구 사용법
 ├── models/                  # 3D 모델 (A/B팀 술래·도망자 .glb)
 ├── qa/                      # 테스트 코드 (Bench.java, 웹 화면 *.test.mjs)
 ├── results/                 # 팀원 결과물
@@ -94,6 +96,7 @@ Crossbase-3D/
 │   ├── runner/
 │   └── evaluation/
 ├── screenshots/             # 기존판·수정판 행동 비교 장면
+├── scripts/                 # 자동 실험 도구 (Experiment.java, experiment.bat/.sh)
 ├── server/                  # Java 로컬 서버, 게임 규칙, 전략 구현
 └── web/                     # 브라우저 화면 (three.js 기반)
 ```
@@ -116,6 +119,8 @@ Crossbase-3D/
 | [docs/roles.md](docs/roles.md) | 상세 역할 분담 |
 | [docs/strategy-template.md](docs/strategy-template.md) | 전략 분석 및 실험 결과 양식 |
 | [docs/experiment-template.md](docs/experiment-template.md) | 성능 분석 양식 |
+| [docs/automation.md](docs/automation.md) | 자동 실험 도구 사용법 |
+| `scripts/Experiment.java` | 자동 실험 실행기 (경기 반복, CSV 저장, 집계) |
 
 그 외 `server/` 아래의 `*Tests.java`는 서버 테스트이고, `qa/`의 파일은 서버·화면 검증용입니다.
 
@@ -179,9 +184,9 @@ return facts.rescueAssigned() ? RunnerAction.RESCUE : RunnerAction.COLLECT;
 | 역할 | 담당 업무 |
 |---|---|
 | **개발 및 통합 담당 (김미리)** | GitHub 저장소 관리 / Claude Code를 활용한 전략 구현 / 술래·도망자 알고리즘 통합 / 실험 결과 기반 최적화 / 최종 코드 및 보고서 작성 |
-| **술래 전략 담당** | 기존 알고리즘 분석 / 상황별 행동 선택 조건 설계 / 상대 도망자 포획 최대화 전략 탐색 / 후보 전략 실험 및 분석 |
-| **도망자 전략 담당** | 기존 알고리즘 분석 / 상황별 행동 선택 조건 설계 / 점수 수집 최대화 및 포획 최소화 전략 탐색 / 후보 전략 실험 및 분석 |
-| **실험 및 성능 분석 담당** | 기존 제공 전략 비교 / 공통 실험 시드 및 평가 기준 설정 / 수정 알고리즘의 성능 및 정상 작동 여부 검증 / 승리·패배 원인 및 개선 방향 분석 |
+| **술래 전략 담당 (유호승)** | 기존 알고리즘 분석 / 상황별 행동 선택 조건 설계 / 상대 도망자 포획 최대화 전략 탐색 / 후보 전략 실험 및 분석 |
+| **도망자 전략 담당 (이은샘)** | 기존 알고리즘 분석 / 상황별 행동 선택 조건 설계 / 점수 수집 최대화 및 포획 최소화 전략 탐색 / 후보 전략 실험 및 분석 |
+| **실험 및 성능 분석 담당 (정승빈)** | 기존 제공 전략 비교 / 공통 실험 시드 및 평가 기준 설정 / 수정 알고리즘의 성능 및 정상 작동 여부 검증 / 승리·패배 원인 및 개선 방향 분석 |
 
 상세 분담은 [docs/roles.md](docs/roles.md)를 참고합니다.
 
@@ -219,7 +224,26 @@ return facts.rescueAssigned() ? RunnerAction.RESCUE : RunnerAction.COLLECT;
 - 불리한 상황과 실패 사례
 - 최종 추천 여부
 
-## 8. 공통 실험 및 검증 방법
+## 8. 자동 실험
+
+브라우저 없이 여러 시드와 상대 전략에서 MyCommander를 자동으로 비교하고 결과를 CSV로 저장합니다. 상세 옵션과 CSV 항목은 [docs/automation.md](docs/automation.md)를 참고합니다. 요구 환경은 게임 실행과 같은 JDK 17 이상입니다.
+
+```bat
+:: Windows
+scripts\experiment.bat --selftest
+scripts\experiment.bat --me=student --opp=baseline --seeds=dev --label=first
+```
+```sh
+# macOS/Linux
+sh scripts/experiment.sh --selftest
+sh scripts/experiment.sh --me=student --opp=baseline --seeds=dev --label=first
+```
+
+- 결과는 `results/evaluation/runs/`에 경기별 CSV와 종합 CSV로 저장됩니다.
+- 시드는 개발용(`--seeds=dev`)과 최종 검증용(`--seeds=final`)이 구분되어 있습니다. 최종 시드는 실험 담당자와 협의해 확정합니다.
+- 경기 1판에 수 초가 걸리므로 처음에는 `--opp`, `--seeds`를 줄여 실행합니다.
+
+## 9. 공통 실험 및 검증 방법
 
 1. 초기 실험에서는 한 역할의 행동 선택 조건을 **하나씩** 변경합니다.
 2. 코드를 수정한 뒤 로컬 서버를 재시작합니다.
@@ -231,7 +255,7 @@ return facts.rescueAssigned() ? RunnerAction.RESCUE : RunnerAction.COLLECT;
 8. 승률, 평균 획득 점수, 평균 상대 점수, 평균 점수 차이를 기록합니다.
 9. 성공 사례뿐 아니라 실패 사례와 원인도 기록합니다.
 
-## 9. 팀별 공유
+## 10. 팀별 공유
 
 행동이 달라진 대표 장면 하나를 선정해 다음 내용을 1분 이내로 설명할 수 있도록 준비합니다.
 
