@@ -14,10 +14,10 @@ README.md의 역할 분담을 바탕으로 담당 업무, 최종 결과물, 저�
 
 | 역할 | 담당자 | 작업 브랜치 | 결과물 저장 경로 |
 |---|---|---|---|
-| 개발 및 통합 담당 | 김미리 | `integration` | `server/MyCommander.java`, `results/` 전체 취합, 최종 보고서 |
+| 개발 및 통합 담당 | 김미리 | `integration` | `server/MyCommander.java`, `results/` 전체 취합 |
 | 술래 전략 담당 | (기록) | `strategy/seeker` | `results/seeker/` |
 | 도망자 전략 담당 | (기록) | `strategy/runner` | `results/runner/` |
-| 실험 및 성능 분석 담당 | (기록) | `evaluation` | `results/evaluation/` |
+| 실험 및 성능 분석 담당 | (기록) | `evaluation` | `results/evaluation/`, 최종 보고서 |
 
 행동 비교 장면 스크린샷은 모든 담당자가 `screenshots/`에 저장합니다.
 
