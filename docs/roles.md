@@ -15,11 +15,12 @@ README.md의 역할 분담을 바탕으로 담당 업무, 최종 결과물, 저�
 | 역할 | 담당자 | 작업 브랜치 | 결과물 저장 경로 |
 |---|---|---|---|
 | 개발 및 통합 담당 | 김미리 | `integration` | `server/MyCommander.java`, `results/` 전체 취합 |
-| 술래 전략 담당 | (기록) | `strategy/seeker` | `results/seeker/` |
-| 도망자 전략 담당 | (기록) | `strategy/runner` | `results/runner/` |
-| 실험 및 성능 분석 담당 | (기록) | `evaluation` | `results/evaluation/`, 최종 보고서 |
+| 술래 전략 담당 | 유호승 | `strategy/seeker` | `results/seeker/` |
+| 도망자 전략 담당 | 이은샘 | `strategy/runner` | `results/runner/` |
+| 실험 및 성능 분석 담당 | 정승빈 | `evaluation` | `results/evaluation/`, 최종 보고서 |
 
 행동 비교 장면 스크린샷은 모든 담당자가 `screenshots/`에 저장합니다.
+
 
 ## 개발 및 통합 담당 (김미리)
 
@@ -32,14 +33,13 @@ README.md의 역할 분담을 바탕으로 담당 업무, 최종 결과물, 저�
 
 ### 최종 결과물
 - 통합된 `server/MyCommander.java`
-- 최종 보고서
 - 병합된 `main` 브랜치
 
 ### 저장 경로
 - 코드: `server/MyCommander.java`
-- 보고서: 경로는 정해지는 대로 이 문서에 기록
+  
 
-## 술래 전략 담당
+## 술래 전략 담당 (유호승)
 
 ### 업무
 - `BaselineCommander`와 제공 예시 전략의 술래 선택 조건 분석
@@ -56,7 +56,8 @@ README.md의 역할 분담을 바탕으로 담당 업무, 최종 결과물, 저�
 - 문서·코드 조각: `results/seeker/`
 - 스크린샷: `screenshots/`
 
-## 도망자 전략 담당
+
+## 도망자 전략 담당 (이은샘)
 
 ### 업무
 - `BaselineCommander`와 제공 예시 전략의 도망자 선택 조건 분석
@@ -73,7 +74,8 @@ README.md의 역할 분담을 바탕으로 담당 업무, 최종 결과물, 저�
 - 문서·코드 조각: `results/runner/`
 - 스크린샷: `screenshots/`
 
-## 실험 및 성능 분석 담당
+
+## 실험 및 성능 분석 담당 (정승빈)
 
 ### 업무
 - 기존 제공 전략 비교
@@ -85,10 +87,13 @@ README.md의 역할 분담을 바탕으로 담당 업무, 최종 결과물, 저�
 - `docs/experiment-template.md` 양식 문서
 - 경기별 결과표와 알고리즘별 종합 성능 비교표
 - 개선 방향 및 최종 추천 알고리즘
+- 최종 보고서
 
 ### 저장 경로
 - `results/evaluation/`
 - 스크린샷: `screenshots/`
+- 보고서: 카톡에 공유
+
 
 ## 작업 흐름
 
