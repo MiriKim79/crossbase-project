@@ -1,0 +1,8 @@
+// 후보: P - 직접 추격 우선(술래 담당자 전략, 비교용)
+// 실험 때 사용한 코드 그대로다. 저장소 밖 임시 폴더에서 BaselineCommander를 상속해 컴파일했고, 두 선택 메서드의 구조는 MyCommander와 같다.
+// 상속(extends)한 부모 후보가 있으면 함께 적었다. .txt 확장자라 컴파일되지 않는다.
+
+// P: direct pursuit first (teammate seeker strategy)
+class P extends BaselineCommander {
+    @Override protected SeekerAction chooseSeeker(Unit u, SeekerFacts f) { return f.targetVisible() ? SeekerAction.PURSUE : SeekerAction.SEARCH; }
+}

@@ -1,0 +1,17 @@
+run_id,label,code_version,me,opponent,me_side,games,wins,draws,losses,win_rate,avg_me_score,avg_opp_score,avg_score_diff,all_jailed_wins,score_wins,all_jailed_losses,score_losses,avg_ticks,avg_me_captures,avg_me_captured,avg_me_points,avg_me_rescues
+20261129-211059,C2,integration@e92edba+dirty|MyCommander:25544671,C2,baseline,A,8,5,0,3,0.625,28.375,23.250,5.125,3,2,2,1,265.000,2.625,2.875,13.000,1.750
+20261129-211059,C2,integration@e92edba+dirty|MyCommander:25544671,C2,baseline,B,8,7,0,1,0.875,28.750,21.625,7.125,4,3,1,0,251.125,2.750,2.375,13.500,1.500
+20261129-211059,C2,integration@e92edba+dirty|MyCommander:25544671,C2,baseline,ALL,16,12,0,4,0.750,28.563,22.438,6.125,7,5,3,1,258.063,2.688,2.625,13.250,1.625
+20261129-211059,C2,integration@e92edba+dirty|MyCommander:25544671,C2,combined,A,8,0,0,8,0.000,20.750,48.250,-27.500,0,0,8,0,191.375,2.000,5.000,10.375,2.000
+20261129-211059,C2,integration@e92edba+dirty|MyCommander:25544671,C2,combined,B,8,1,0,7,0.125,23.000,39.875,-16.875,1,0,6,1,189.750,1.625,4.375,12.250,2.000
+20261129-211059,C2,integration@e92edba+dirty|MyCommander:25544671,C2,combined,ALL,16,1,0,15,0.063,21.875,44.063,-22.188,1,0,14,1,190.563,1.813,4.688,11.313,2.000
+20261129-211059,C2,integration@e92edba+dirty|MyCommander:25544671,C2,pressure,A,8,0,0,8,0.000,25.250,39.250,-14.000,0,0,5,3,205.125,3.625,4.250,10.875,1.875
+20261129-211059,C2,integration@e92edba+dirty|MyCommander:25544671,C2,pressure,B,8,1,0,7,0.125,23.875,40.375,-16.500,0,1,6,1,249.375,3.000,4.000,12.625,1.750
+20261129-211059,C2,integration@e92edba+dirty|MyCommander:25544671,C2,pressure,ALL,16,1,0,15,0.063,24.563,39.813,-15.250,0,1,11,4,227.250,3.313,4.125,11.750,1.813
+20261129-211059,C2,integration@e92edba+dirty|MyCommander:25544671,C2,rush,A,8,0,0,8,0.000,27.875,52.500,-24.625,0,0,4,4,285.875,3.250,4.250,13.875,2.250
+20261129-211059,C2,integration@e92edba+dirty|MyCommander:25544671,C2,rush,B,8,1,0,7,0.125,27.875,53.250,-25.375,1,0,5,2,268.875,3.375,4.500,11.750,2.375
+20261129-211059,C2,integration@e92edba+dirty|MyCommander:25544671,C2,rush,ALL,16,1,0,15,0.063,27.875,52.875,-25.000,1,0,9,6,277.375,3.313,4.375,12.813,2.313
+20261129-211059,C2,integration@e92edba+dirty|MyCommander:25544671,C2,rescue,A,8,0,0,8,0.000,28.750,52.625,-23.875,0,0,4,4,283.000,3.250,4.875,13.250,3.000
+20261129-211059,C2,integration@e92edba+dirty|MyCommander:25544671,C2,rescue,B,8,0,0,8,0.000,25.875,53.500,-27.625,0,0,4,4,261.500,3.250,4.375,11.500,2.500
+20261129-211059,C2,integration@e92edba+dirty|MyCommander:25544671,C2,rescue,ALL,16,0,0,16,0.000,27.313,53.063,-25.750,0,0,8,8,272.250,3.250,4.625,12.375,2.750
+20261129-211059,C2,integration@e92edba+dirty|MyCommander:25544671,C2,ALL,ALL,80,15,0,65,0.188,26.038,42.450,-16.413,9,6,45,20,245.100,2.875,4.088,12.300,2.100

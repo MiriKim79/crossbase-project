@@ -94,7 +94,8 @@ Crossbase-3D/
 ├── results/                 # 팀원 결과물
 │   ├── seeker/
 │   ├── runner/
-│   └── evaluation/
+│   ├── evaluation/
+│   └── integration/         # 통합 실험 및 최종 전략 선정 결과 (CSV, 후보 코드)
 ├── screenshots/             # 기존판·수정판 행동 비교 장면
 ├── scripts/                 # 자동 실험 도구 (Experiment.java, experiment.bat/.sh)
 ├── server/                  # Java 로컬 서버, 게임 규칙, 전략 구현
@@ -215,6 +216,7 @@ return facts.rescueAssigned() ? RunnerAction.RESCUE : RunnerAction.COLLECT;
 | [results/seeker/](results/seeker/) | 술래 전략 결과물 |
 | [results/runner/](results/runner/) | 도망자 전략 결과물 |
 | [results/evaluation/](results/evaluation/) | 실험 및 성능 분석 결과물 |
+| [results/integration/README.md](results/integration/README.md) | 통합 실험 및 최종 전략 선정 결과 (결론: 초기 MyCommander 유지). CSV는 [dev80/](results/integration/dev80/), [validation400/](results/integration/validation400/), 후보 코드는 [candidates/](results/integration/candidates/) |
 | [screenshots/](screenshots/) | 행동 비교 장면 |
 
 전략별로 다음 항목을 기록합니다.
