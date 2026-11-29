@@ -1,0 +1,3 @@
+run_id,label,code_version,split,seed,me,opponent,me_side,end,result,end_reason,ticks,me_score,opp_score,score_diff,me_captures,me_captured,me_points,opp_points,me_rescues,opp_rescues,first_capture_tick,act_PURSUE,act_INTERCEPT,act_SEARCH,act_COLLECT,act_RESCUE,act_EVADE,audit_ok,trace_hash
+20261129-000439,repro-serial,evaluation@742399b|MyCommander:74e7becb,custom,7,student,rush,A,B_WIN,LOSS,TICK_LIMIT_SCORE,360,41,45,-4,3,4,23,28,4,3,93,626,2,92,606,33,358,true,2a754dd8068a441e
+20261129-000439,repro-serial,evaluation@742399b|MyCommander:74e7becb,custom,7,student,rush,B,A_WIN,LOSS,TICK_LIMIT_SCORE,360,53,86,-33,7,6,18,56,6,6,57,580,2,138,543,62,333,true,a0e38778a28deea7

@@ -1,0 +1,43 @@
+{
+  "selected_at_kst": "2026-11-29T00:05:34.674502+09:00",
+  "rule": "Development win rate, then average score difference; exclude duplicate student",
+  "selected_strategy": "rush",
+  "ranking": [
+    {
+      "strategy": "rush",
+      "games": 64,
+      "wins": 52,
+      "win_rate": 0.8125,
+      "avg_score_diff": 10.390625
+    },
+    {
+      "strategy": "rescue",
+      "games": 64,
+      "wins": 47,
+      "win_rate": 0.734375,
+      "avg_score_diff": 10.90625
+    },
+    {
+      "strategy": "combined",
+      "games": 64,
+      "wins": 29,
+      "win_rate": 0.453125,
+      "avg_score_diff": 1.859375
+    },
+    {
+      "strategy": "pressure",
+      "games": 64,
+      "wins": 21,
+      "win_rate": 0.328125,
+      "avg_score_diff": -3.90625
+    },
+    {
+      "strategy": "baseline",
+      "games": 64,
+      "wins": 6,
+      "win_rate": 0.09375,
+      "avg_score_diff": -19.25
+    }
+  ],
+  "validation_results_read": false
+}

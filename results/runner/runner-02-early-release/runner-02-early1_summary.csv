@@ -1,0 +1,17 @@
+run_id,label,code_version,me,opponent,me_side,games,wins,draws,losses,win_rate,avg_me_score,avg_opp_score,avg_score_diff,all_jailed_wins,score_wins,all_jailed_losses,score_losses,avg_ticks,avg_me_captures,avg_me_captured,avg_me_points,avg_me_rescues
+20261129-091352,runner-02-early1,strategy/runner@629be21+dirty|MyCommander:959e9529,student,baseline,A,8,2,0,6,0.250,22.250,29.125,-6.875,1,1,2,4,305.500,2.250,2.125,11.375,1.250
+20261129-091352,runner-02-early1,strategy/runner@629be21+dirty|MyCommander:959e9529,student,baseline,B,8,3,0,5,0.375,29.625,35.625,-6.000,1,2,3,2,266.750,3.000,3.625,15.000,2.125
+20261129-091352,runner-02-early1,strategy/runner@629be21+dirty|MyCommander:959e9529,student,baseline,ALL,16,5,0,11,0.313,25.938,32.375,-6.438,2,3,5,6,286.125,2.625,2.875,13.188,1.688
+20261129-091352,runner-02-early1,strategy/runner@629be21+dirty|MyCommander:959e9529,student,combined,A,8,0,0,8,0.000,24.250,46.875,-22.625,0,0,8,0,194.000,3.125,5.250,10.125,2.250
+20261129-091352,runner-02-early1,strategy/runner@629be21+dirty|MyCommander:959e9529,student,combined,B,8,1,0,7,0.125,20.375,32.125,-11.750,1,0,6,1,143.875,1.750,4.625,7.875,2.375
+20261129-091352,runner-02-early1,strategy/runner@629be21+dirty|MyCommander:959e9529,student,combined,ALL,16,1,0,15,0.063,22.313,39.500,-17.188,1,0,14,1,168.938,2.438,4.938,9.000,2.313
+20261129-091352,runner-02-early1,strategy/runner@629be21+dirty|MyCommander:959e9529,student,pressure,A,8,0,0,8,0.000,19.750,38.250,-18.500,0,0,7,1,193.625,2.125,4.500,9.500,1.750
+20261129-091352,runner-02-early1,strategy/runner@629be21+dirty|MyCommander:959e9529,student,pressure,B,8,0,0,8,0.000,25.375,37.875,-12.500,0,0,8,0,197.750,1.750,5.500,13.625,2.500
+20261129-091352,runner-02-early1,strategy/runner@629be21+dirty|MyCommander:959e9529,student,pressure,ALL,16,0,0,16,0.000,22.563,38.063,-15.500,0,0,15,1,195.688,1.938,5.000,11.563,2.125
+20261129-091352,runner-02-early1,strategy/runner@629be21+dirty|MyCommander:959e9529,student,rush,A,8,0,0,8,0.000,31.750,57.125,-25.375,0,0,5,3,289.500,3.500,5.375,14.250,3.375
+20261129-091352,runner-02-early1,strategy/runner@629be21+dirty|MyCommander:959e9529,student,rush,B,8,1,0,7,0.125,26.250,46.250,-20.000,1,0,4,3,221.125,2.250,3.875,14.250,2.125
+20261129-091352,runner-02-early1,strategy/runner@629be21+dirty|MyCommander:959e9529,student,rush,ALL,16,1,0,15,0.063,29.000,51.688,-22.688,1,0,9,6,255.313,2.875,4.625,14.250,2.750
+20261129-091352,runner-02-early1,strategy/runner@629be21+dirty|MyCommander:959e9529,student,rescue,A,8,0,0,8,0.000,33.125,53.875,-20.750,0,0,3,5,305.625,3.875,4.625,14.875,3.250
+20261129-091352,runner-02-early1,strategy/runner@629be21+dirty|MyCommander:959e9529,student,rescue,B,8,0,0,8,0.000,22.875,43.000,-20.125,0,0,4,4,251.875,1.250,3.250,15.875,1.500
+20261129-091352,runner-02-early1,strategy/runner@629be21+dirty|MyCommander:959e9529,student,rescue,ALL,16,0,0,16,0.000,28.000,48.438,-20.438,0,0,7,9,278.750,2.563,3.938,15.375,2.375
+20261129-091352,runner-02-early1,strategy/runner@629be21+dirty|MyCommander:959e9529,student,ALL,ALL,80,7,0,73,0.088,25.563,42.013,-16.450,4,3,50,23,236.963,2.488,4.275,12.675,2.250

@@ -1,0 +1,5 @@
+run_id,label,code_version,me,opponent,me_side,games,wins,draws,losses,win_rate,avg_me_score,avg_opp_score,avg_score_diff,all_jailed_wins,score_wins,all_jailed_losses,score_losses,avg_ticks,avg_me_captures,avg_me_captured,avg_me_points,avg_me_rescues
+20261129-000450,dev-rush,evaluation@742399b|MyCommander:74e7becb,rush,rescue,A,8,3,0,5,0.375,52.750,55.875,-3.125,0,3,0,5,360.000,6.125,4.500,26.625,4.375
+20261129-000450,dev-rush,evaluation@742399b|MyCommander:74e7becb,rush,rescue,B,8,4,1,3,0.500,67.875,68.500,-0.625,0,4,1,2,347.250,9.875,6.375,29.000,5.875
+20261129-000450,dev-rush,evaluation@742399b|MyCommander:74e7becb,rush,rescue,ALL,16,7,1,8,0.438,60.313,62.188,-1.875,0,7,1,7,353.625,8.000,5.438,27.813,5.125
+20261129-000450,dev-rush,evaluation@742399b|MyCommander:74e7becb,rush,ALL,ALL,16,7,1,8,0.438,60.313,62.188,-1.875,0,7,1,7,353.625,8.000,5.438,27.813,5.125

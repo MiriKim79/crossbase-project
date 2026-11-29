@@ -1,0 +1,40 @@
+run 20261129-000431 | evaluation@742399b|MyCommander:74e7becb | 32 matches | seeds=custom(8) threads=4
+seed=20261116 pressure(A) vs rush: LOSS 46:71 tick=360 TICK_LIMIT_SCORE
+seed=20261116 pressure(B) vs rush: LOSS 32:33 tick=360 TICK_LIMIT_SCORE
+seed=7 pressure(A) vs rush: LOSS 64:66 tick=360 TICK_LIMIT_SCORE
+seed=7 pressure(B) vs rush: LOSS 52:59 tick=360 TICK_LIMIT_SCORE
+seed=8 pressure(A) vs rush: WIN 27:11 tick=97 ALL_JAILED
+seed=8 pressure(B) vs rush: LOSS 57:61 tick=360 TICK_LIMIT_SCORE
+seed=9 pressure(A) vs rush: LOSS 36:56 tick=360 TICK_LIMIT_SCORE
+seed=9 pressure(B) vs rush: LOSS 40:52 tick=360 TICK_LIMIT_SCORE
+seed=11 pressure(A) vs rush: LOSS 42:51 tick=360 TICK_LIMIT_SCORE
+seed=11 pressure(B) vs rush: LOSS 55:58 tick=360 TICK_LIMIT_SCORE
+seed=15 pressure(A) vs rush: LOSS 40:63 tick=360 TICK_LIMIT_SCORE
+seed=15 pressure(B) vs rush: LOSS 51:72 tick=360 TICK_LIMIT_SCORE
+seed=21 pressure(A) vs rush: LOSS 58:60 tick=360 TICK_LIMIT_SCORE
+seed=21 pressure(B) vs rush: LOSS 23:62 tick=245 ALL_JAILED
+seed=42 pressure(A) vs rush: LOSS 102:110 tick=360 TICK_LIMIT_SCORE
+seed=42 pressure(B) vs rush: LOSS 29:42 tick=360 TICK_LIMIT_SCORE
+seed=20261116 pressure(A) vs rescue: LOSS 48:75 tick=360 TICK_LIMIT_SCORE
+seed=20261116 pressure(B) vs rescue: DRAW 39:39 tick=360 TICK_LIMIT_TIE
+seed=7 pressure(A) vs rescue: LOSS 65:72 tick=360 TICK_LIMIT_SCORE
+seed=7 pressure(B) vs rescue: LOSS 57:60 tick=360 TICK_LIMIT_SCORE
+seed=8 pressure(A) vs rescue: WIN 61:53 tick=360 TICK_LIMIT_SCORE
+seed=8 pressure(B) vs rescue: LOSS 41:60 tick=360 TICK_LIMIT_SCORE
+seed=9 pressure(A) vs rescue: LOSS 39:56 tick=360 TICK_LIMIT_SCORE
+seed=9 pressure(B) vs rescue: LOSS 48:72 tick=360 TICK_LIMIT_SCORE
+seed=11 pressure(A) vs rescue: LOSS 39:49 tick=360 TICK_LIMIT_SCORE
+seed=11 pressure(B) vs rescue: LOSS 42:62 tick=360 TICK_LIMIT_SCORE
+seed=15 pressure(A) vs rescue: LOSS 47:49 tick=360 TICK_LIMIT_SCORE
+seed=15 pressure(B) vs rescue: LOSS 33:53 tick=360 TICK_LIMIT_SCORE
+seed=21 pressure(A) vs rescue: WIN 43:39 tick=360 TICK_LIMIT_SCORE
+seed=21 pressure(B) vs rescue: LOSS 48:64 tick=360 TICK_LIMIT_SCORE
+seed=42 pressure(A) vs rescue: LOSS 62:84 tick=360 TICK_LIMIT_SCORE
+seed=42 pressure(B) vs rescue: LOSS 59:70 tick=360 TICK_LIMIT_SCORE
+
+opponent   games  win draw loss win_rate   me_avg  opp_avg  diff_avg
+rush          16    1    0   15    0.063    47.13    57.94    -10.81
+rescue        16    2    1   13    0.125    48.19    59.81    -11.63
+ALL           32    3    1   28    0.094    47.66    58.88    -11.22
+Saved: results\evaluation\seungbin\dev\dev-pressure_20261129-000431_matches.csv
+       results\evaluation\seungbin\dev\dev-pressure_20261129-000431_summary.csv

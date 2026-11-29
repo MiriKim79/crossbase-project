@@ -1,0 +1,117 @@
+PASS expanded 39 x 27 x 2
+PASS 12 cameras, six per team
+PASS mirror geometry
+PASS all floors walkable connected
+PASS wall blocks ray
+PASS no through-floor vision
+PASS same seed replay exact
+PASS prisons symmetric
+PASS API enemies vision filtered
+PASS capture score/prison
+PASS rescue score transfer
+PASS time limit end
+PASS simultaneous all-captured draw
+PASS complete automated match
+14 test groups passed; walkable=1492
+PASS manual hold leaves other commanders active
+PASS manual legal cardinal movement
+PASS manual stairs restricted to staircase
+PASS manual floor changes on stairs
+PASS manual destination uses original BFS
+PASS jailed bot cannot be moved manually
+PASS HTTP reset seeds fresh state
+PASS HTTP player hold
+PASS HTTP player move
+PASS HTTP state/replay preserve original snapshots
+PASS HTTP map serves original bytes
+PASS HTTP invalid requests cannot advance state
+PASS cross-origin state mutation rejected
+PASS HTTP serves static web entry
+PASS HTTP serves only web directory
+PASS HTTP current bot profiles
+PASS HTTP reset selects two distinct bot policies
+PASS HTTP steps execute selected policies
+PASS HTTP invalid profile cannot replace the active game
+PASS visible pursuit overrides point and avoids immediate catch
+PASS default demo completes
+PASS built-in profiles finish under current rule set (historical score when disabled)
+PASS telemetry absent on reset
+PASS telemetry takes the exact pre-move View without additional strategy calls
+PASS telemetry observation stays pre-move while final state advances
+PASS telemetry isolates team orders and preserves submitted manual override
+PASS telemetry decision ticks and prior replay frame are independent
+PASS persistent ABAB reroutes to a legal tile
+PASS loop state resets on a fresh match
+PASS loop recovery does not interrupt a legal prison entry
+PASS rescue-first prioritizes an available capture rescue over a point
+PASS rescue-first runner avoids an occupied prison
+PASS rescue and rush finish deterministically through engine
+PASS swap records legal contact before actual jail arrival
+PASS typed effects serialized per tick, reset empty
+PASS rescues record actual partial and zero transfers in engine order
+PASS contested disappearing point produces no scoring effect
+PASS co-located allies produce one credit event for the point
+PASS non-event tick clears previous frame events
+PASS four mirrored restricted gates; ordinary cells unchanged
+PASS gate movement separate from opaque sightline
+PASS manual allowed role enters; role-aware View agrees
+PASS manual allowed role exits shortcut by destination
+PASS manual direct and clicked denied-role gate entry rejected
+PASS AI allowed role enters gate without vision leak
+PASS AI denied role detours and no points spawn on gate
+PASS friendly swap rejected, actual destinations unchanged
+PASS occupied hold propagates back along a chain
+PASS following is legal once every occupant vacates
+PASS opposing seekers' contested tile gives neither side priority
+PASS stair swap manual vs bot rejected
+PASS seeker tags a blocking opponent without crossing
+PASS opposed shared free destination resolves contact, not overlap
+PASS unrelated occupied destination cannot create a phantom tag
+PASS shared cage release remains possible without same-team deadlock
+PASS released cage occupants disperse using distinct legal exits
+PASS whole game has no non-cage overlap or forbidden role gate occupancy
+PASS baseline seeker pursuit: visible reachable target
+PASS baseline seeker interception: wait at projected junction, distinct from pursuit on identical observation
+PASS baseline intercept fallback when direction history unavailable
+PASS baseline seeker search reaches last actually observed cell
+PASS cooperation: caller pursues, supporter holds reserved cutoff
+PASS lost signal releases the cutoff immediately and enters last-seen search
+PASS single seeker pursues without a support assignment
+PASS shared support signal exposes per-role assignment only from team View
+PASS same junction cannot be booked twice
+PASS same-or-later arrival cannot be assigned a cutoff
+PASS unseen runner cannot publish current coordinates or a fresh support signal
+PASS baseline seeker search falls back to legal deterministic patrol
+PASS baseline runner collects a visible point
+PASS baseline runner rescue: exactly one nearest viable runner, other keeps collecting
+PASS baseline unsafe rescue assignment suppressed
+PASS baseline runner evasion overrides a point at a known seeker
+PASS baseline evade hysteresis quiet tick 1
+PASS baseline evade hysteresis quiet tick 2
+PASS baseline evade hysteresis quiet tick 3
+PASS baseline threat paths include seeker-only gate; runner path excludes it
+PASS baseline unreachable target equals no visible reachable target
+PASS R13 side 0 exact first edge of seed314 four-cell chase
+PASS R13 side 0 follow-through scores once
+PASS R13 idle seeker cannot reach
+PASS R13 blocked desired follow-through cannot tag
+PASS R13 unrelated adjacent movement cannot tag
+PASS R13 runner escaping via stairs cannot be reached across floors
+PASS R13 side 1 exact first edge of seed314 four-cell chase
+PASS R13 side 1 follow-through scores once
+PASS R13 idle seeker cannot reach
+PASS R13 blocked desired follow-through cannot tag
+PASS R13 unrelated adjacent movement cannot tag
+PASS R13 runner escaping via stairs cannot be reached across floors
+PASS R13 opaque gate cannot be used as a reach endpoint
+PASS R13 contact extension cannot consume an unobserved runner
+PASS R13 diagonal post-move coordinate is out of reach
+PASS R14 actual seeker cadence, side 0
+PASS R14 actual runner cadence, side 0
+PASS R14 actual seeker cadence, side 1
+PASS R14 actual runner cadence, side 1
+PASS R14 11:10 movement slots for role ID 0
+PASS R14 11:10 movement slots for role ID 1
+PASS R14 11:10 movement slots for role ID 2
+PASS R14 11:10 movement slots for role ID 3
+PASS R14 11:10 movement slots for role ID 4

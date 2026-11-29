@@ -1,0 +1,17 @@
+run_id,label,code_version,split,seed,me,opponent,me_side,end,result,end_reason,ticks,me_score,opp_score,score_diff,me_captures,me_captured,me_points,opp_points,me_rescues,opp_rescues,first_capture_tick,act_PURSUE,act_INTERCEPT,act_SEARCH,act_COLLECT,act_RESCUE,act_EVADE,audit_ok,trace_hash
+20261129-000753,official-rush,evaluation@742399b|MyCommander:74e7becb,custom,1166606310,rush,rescue,A,B_WIN,LOSS,TICK_LIMIT_SCORE,360,51,53,-2,6,4,27,27,4,6,56,,,,,,,true,ce7625e07bbd8117
+20261129-000753,official-rush,evaluation@742399b|MyCommander:74e7becb,custom,1166606310,rush,rescue,B,A_WIN,LOSS,TICK_LIMIT_SCORE,360,56,57,-1,5,5,31,32,5,5,56,,,,,,,true,30ee366b96c5f0cf
+20261129-000753,official-rush,evaluation@742399b|MyCommander:74e7becb,custom,340094679,rush,rescue,A,B_WIN,LOSS,TICK_LIMIT_SCORE,360,52,66,-14,6,4,31,37,3,6,130,,,,,,,true,1aac1899234b2e5c
+20261129-000753,official-rush,evaluation@742399b|MyCommander:74e7becb,custom,340094679,rush,rescue,B,A_WIN,LOSS,ALL_JAILED,184,27,47,-20,1,4,22,27,1,1,130,,,,,,,true,59d7f747926e56b4
+20261129-000753,official-rush,evaluation@742399b|MyCommander:74e7becb,custom,1700106527,rush,rescue,A,B_WIN,LOSS,TICK_LIMIT_SCORE,360,67,70,-3,5,4,45,47,4,5,54,,,,,,,true,967a6b7b841b4f78
+20261129-000753,official-rush,evaluation@742399b|MyCommander:74e7becb,custom,1700106527,rush,rescue,B,A_WIN,LOSS,TICK_LIMIT_SCORE,360,73,74,-1,4,6,44,53,6,3,54,,,,,,,true,b6caa9e35c65fbd0
+20261129-000753,official-rush,evaluation@742399b|MyCommander:74e7becb,custom,577322294,rush,rescue,A,B_WIN,LOSS,TICK_LIMIT_SCORE,360,59,82,-23,5,5,37,54,4,5,56,,,,,,,true,e77876bc3126b956
+20261129-000753,official-rush,evaluation@742399b|MyCommander:74e7becb,custom,577322294,rush,rescue,B,B_WIN,WIN,TICK_LIMIT_SCORE,360,59,46,13,6,5,32,18,5,6,56,,,,,,,true,3f16594784dcc9b1
+20261129-000753,official-rush,evaluation@742399b|MyCommander:74e7becb,custom,166500606,rush,rescue,A,B_WIN,LOSS,TICK_LIMIT_SCORE,360,53,66,-13,2,3,40,54,3,2,68,,,,,,,true,a63e6a44f2dc7b3e
+20261129-000753,official-rush,evaluation@742399b|MyCommander:74e7becb,custom,166500606,rush,rescue,B,B_WIN,WIN,TICK_LIMIT_SCORE,360,52,49,3,5,3,33,28,3,5,68,,,,,,,true,6e53b17ac5b87d6a
+20261129-000753,official-rush,evaluation@742399b|MyCommander:74e7becb,custom,106202069,rush,rescue,A,A_WIN,WIN,TICK_LIMIT_SCORE,360,66,60,6,5,6,38,33,6,5,80,,,,,,,true,1521931e3f36a34a
+20261129-000753,official-rush,evaluation@742399b|MyCommander:74e7becb,custom,106202069,rush,rescue,B,A_WIN,LOSS,TICK_LIMIT_SCORE,360,59,60,-1,2,9,28,36,9,2,80,,,,,,,true,d33fd8fc3137f70e
+20261129-000753,official-rush,evaluation@742399b|MyCommander:74e7becb,custom,1702301423,rush,rescue,A,B_WIN,LOSS,TICK_LIMIT_SCORE,360,55,58,-3,8,2,36,27,1,8,34,,,,,,,true,cfeea6d80769a52d
+20261129-000753,official-rush,evaluation@742399b|MyCommander:74e7becb,custom,1702301423,rush,rescue,B,A_WIN,LOSS,TICK_LIMIT_SCORE,360,56,58,-2,4,6,30,34,6,4,34,,,,,,,true,aa5fde8b534d01f0
+20261129-000753,official-rush,evaluation@742399b|MyCommander:74e7becb,custom,1991201593,rush,rescue,A,A_WIN,WIN,TICK_LIMIT_SCORE,360,98,89,9,4,17,39,43,17,4,31,,,,,,,true,1457a1b29030996a
+20261129-000753,official-rush,evaluation@742399b|MyCommander:74e7becb,custom,1991201593,rush,rescue,B,A_WIN,LOSS,TICK_LIMIT_SCORE,360,45,48,-3,6,3,24,24,3,6,31,,,,,,,true,9c2cecb19609dcaf

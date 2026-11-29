@@ -1,0 +1,17 @@
+run_id,label,code_version,me,opponent,me_side,games,wins,draws,losses,win_rate,avg_me_score,avg_opp_score,avg_score_diff,all_jailed_wins,score_wins,all_jailed_losses,score_losses,avg_ticks,avg_me_captures,avg_me_captured,avg_me_points,avg_me_rescues
+20261129-111848,runner-04-rescue-evade8-s100,strategy/runner@629be21+dirty|MyCommander:76f77908,student,baseline,A,40,17,4,19,0.425,28.500,29.900,-1.400,5,12,12,7,307.400,2.825,3.100,14.900,1.950
+20261129-111848,runner-04-rescue-evade8-s100,strategy/runner@629be21+dirty|MyCommander:76f77908,student,baseline,B,40,10,5,25,0.250,25.525,29.475,-3.950,7,3,12,13,297.075,2.675,2.950,12.525,1.850
+20261129-111848,runner-04-rescue-evade8-s100,strategy/runner@629be21+dirty|MyCommander:76f77908,student,baseline,ALL,80,27,9,44,0.338,27.013,29.688,-2.675,12,15,24,20,302.238,2.750,3.025,13.713,1.900
+20261129-111848,runner-04-rescue-evade8-s100,strategy/runner@629be21+dirty|MyCommander:76f77908,student,combined,A,40,5,0,35,0.125,24.475,39.675,-15.200,3,2,26,9,214.050,2.325,4.925,10.675,2.675
+20261129-111848,runner-04-rescue-evade8-s100,strategy/runner@629be21+dirty|MyCommander:76f77908,student,combined,B,40,2,0,38,0.050,21.700,40.500,-18.800,0,2,32,6,209.025,2.225,5.025,9.675,2.350
+20261129-111848,runner-04-rescue-evade8-s100,strategy/runner@629be21+dirty|MyCommander:76f77908,student,combined,ALL,80,7,0,73,0.088,23.088,40.088,-17.000,3,4,58,15,211.538,2.275,4.975,10.175,2.513
+20261129-111848,runner-04-rescue-evade8-s100,strategy/runner@629be21+dirty|MyCommander:76f77908,student,pressure,A,40,5,0,35,0.125,30.150,45.600,-15.450,3,2,27,8,248.075,3.850,5.250,12.700,2.875
+20261129-111848,runner-04-rescue-evade8-s100,strategy/runner@629be21+dirty|MyCommander:76f77908,student,pressure,B,40,7,1,32,0.175,22.850,32.375,-9.525,6,1,25,7,207.950,2.300,4.275,10.000,2.075
+20261129-111848,runner-04-rescue-evade8-s100,strategy/runner@629be21+dirty|MyCommander:76f77908,student,pressure,ALL,80,12,1,67,0.150,26.500,38.988,-12.488,9,3,52,15,228.013,3.075,4.763,11.350,2.475
+20261129-111848,runner-04-rescue-evade8-s100,strategy/runner@629be21+dirty|MyCommander:76f77908,student,rush,A,40,1,0,39,0.025,26.950,52.300,-25.350,1,0,12,27,313.025,3.350,4.200,11.400,2.750
+20261129-111848,runner-04-rescue-evade8-s100,strategy/runner@629be21+dirty|MyCommander:76f77908,student,rush,B,40,4,0,36,0.100,32.450,55.725,-23.275,1,3,19,17,286.400,4.150,4.800,13.950,3.075
+20261129-111848,runner-04-rescue-evade8-s100,strategy/runner@629be21+dirty|MyCommander:76f77908,student,rush,ALL,80,5,0,75,0.063,29.700,54.013,-24.313,2,3,31,44,299.713,3.750,4.500,12.675,2.913
+20261129-111848,runner-04-rescue-evade8-s100,strategy/runner@629be21+dirty|MyCommander:76f77908,student,rescue,A,40,1,0,39,0.025,27.025,53.000,-25.975,1,0,11,28,318.900,3.525,4.125,11.575,2.700
+20261129-111848,runner-04-rescue-evade8-s100,strategy/runner@629be21+dirty|MyCommander:76f77908,student,rescue,B,40,1,0,39,0.025,31.025,54.350,-23.325,0,1,17,22,297.950,4.375,4.475,12.450,2.950
+20261129-111848,runner-04-rescue-evade8-s100,strategy/runner@629be21+dirty|MyCommander:76f77908,student,rescue,ALL,80,2,0,78,0.025,29.025,53.675,-24.650,1,1,28,50,308.425,3.950,4.300,12.013,2.825
+20261129-111848,runner-04-rescue-evade8-s100,strategy/runner@629be21+dirty|MyCommander:76f77908,student,ALL,ALL,400,53,10,337,0.133,27.065,43.290,-16.225,27,26,193,144,269.985,3.160,4.313,11.985,2.525

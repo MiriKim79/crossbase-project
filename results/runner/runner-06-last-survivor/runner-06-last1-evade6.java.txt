@@ -1,0 +1,21 @@
+/** Practice file: edit the conditions in the two choice methods, not the six provided actions. */
+public class MyCommander extends BaselineCommander {
+    // 살아 있는 도망자 수 세기: 한 틱에 chooseSeeker가 먼저 불리고, 그다음 살아 있는 도망자 수만큼 chooseRunner가 불린다.
+    private int runnerCalls = 0, aliveRunners = 3;
+    private boolean countingRunners = false;
+
+    @Override protected SeekerAction chooseSeeker(Unit unit, SeekerFacts facts) {
+        if (countingRunners) { aliveRunners = runnerCalls; runnerCalls = 0; countingRunners = false; }
+        if (!facts.targetVisible()) return SeekerAction.SEARCH;
+        return facts.interceptAvailable() ? SeekerAction.INTERCEPT : SeekerAction.PURSUE;
+    }
+
+    @Override protected RunnerAction chooseRunner(Unit unit, RunnerFacts facts) {
+        countingRunners = true; runnerCalls++;
+        // 변경: 직전 틱에 살아 있던 도망자가 1명뿐이면(마지막 생존자) 술래가 6칸 내에 보일 때 회피 시작
+        int d = facts.nearestVisibleSeeker();
+        if (aliveRunners == 1 && d >= 0 && d <= 6) return RunnerAction.EVADE;
+        if (facts.evading()) return RunnerAction.EVADE;
+        return facts.rescueAssigned() ? RunnerAction.RESCUE : RunnerAction.COLLECT;
+    }
+}

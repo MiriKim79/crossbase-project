@@ -1,0 +1,17 @@
+run_id,label,code_version,me,opponent,me_side,games,wins,draws,losses,win_rate,avg_me_score,avg_opp_score,avg_score_diff,all_jailed_wins,score_wins,all_jailed_losses,score_losses,avg_ticks,avg_me_captures,avg_me_captured,avg_me_points,avg_me_rescues
+20261129-000242,dev-baseline,evaluation@742399b|MyCommander:74e7becb,baseline,student,A,8,4,0,4,0.500,27.000,25.375,1.625,2,2,2,2,298.125,2.500,1.875,16.375,0.875
+20261129-000242,dev-baseline,evaluation@742399b|MyCommander:74e7becb,baseline,student,B,8,4,0,4,0.500,25.375,27.000,-1.625,2,2,2,2,298.125,1.875,2.500,14.125,1.500
+20261129-000242,dev-baseline,evaluation@742399b|MyCommander:74e7becb,baseline,student,ALL,16,8,0,8,0.500,26.188,26.188,0.000,4,4,4,4,298.125,2.188,2.188,15.250,1.188
+20261129-000242,dev-baseline,evaluation@742399b|MyCommander:74e7becb,baseline,combined,A,8,1,0,7,0.125,22.500,44.125,-21.625,1,0,7,0,174.250,2.000,4.875,9.875,2.250
+20261129-000242,dev-baseline,evaluation@742399b|MyCommander:74e7becb,baseline,combined,B,8,1,0,7,0.125,25.500,39.750,-14.250,1,0,5,2,219.375,1.875,4.500,13.125,2.375
+20261129-000242,dev-baseline,evaluation@742399b|MyCommander:74e7becb,baseline,combined,ALL,16,2,0,14,0.125,24.000,41.938,-17.938,2,0,12,2,196.813,1.938,4.688,11.500,2.313
+20261129-000242,dev-baseline,evaluation@742399b|MyCommander:74e7becb,baseline,pressure,A,8,1,0,7,0.125,20.875,32.250,-11.375,1,0,6,1,156.500,2.250,4.250,9.250,1.875
+20261129-000242,dev-baseline,evaluation@742399b|MyCommander:74e7becb,baseline,pressure,B,8,3,0,5,0.375,31.000,35.875,-4.875,0,3,5,0,231.875,1.875,4.500,18.250,2.625
+20261129-000242,dev-baseline,evaluation@742399b|MyCommander:74e7becb,baseline,pressure,ALL,16,4,0,12,0.250,25.938,34.063,-8.125,1,3,11,1,194.188,2.063,4.375,13.750,2.250
+20261129-000242,dev-baseline,evaluation@742399b|MyCommander:74e7becb,baseline,rush,A,8,0,0,8,0.000,31.000,56.750,-25.750,0,0,3,5,312.750,4.250,4.375,13.500,2.875
+20261129-000242,dev-baseline,evaluation@742399b|MyCommander:74e7becb,baseline,rush,B,8,0,0,8,0.000,29.750,53.250,-23.500,0,0,4,4,263.500,3.500,4.000,15.625,2.250
+20261129-000242,dev-baseline,evaluation@742399b|MyCommander:74e7becb,baseline,rush,ALL,16,0,0,16,0.000,30.375,55.000,-24.625,0,0,7,9,288.125,3.875,4.188,14.563,2.563
+20261129-000242,dev-baseline,evaluation@742399b|MyCommander:74e7becb,baseline,rescue,A,8,0,0,8,0.000,35.750,59.625,-23.875,0,0,3,5,321.250,5.250,4.000,17.000,2.750
+20261129-000242,dev-baseline,evaluation@742399b|MyCommander:74e7becb,baseline,rescue,B,8,0,0,8,0.000,29.000,57.750,-28.750,0,0,5,3,277.750,2.750,5.000,14.875,2.750
+20261129-000242,dev-baseline,evaluation@742399b|MyCommander:74e7becb,baseline,rescue,ALL,16,0,0,16,0.000,32.375,58.688,-26.313,0,0,8,8,299.500,4.000,4.500,15.938,2.750
+20261129-000242,dev-baseline,evaluation@742399b|MyCommander:74e7becb,baseline,ALL,ALL,80,14,0,66,0.175,27.775,43.175,-15.400,7,7,42,24,255.350,2.813,3.988,14.200,2.213

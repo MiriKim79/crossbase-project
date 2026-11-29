@@ -1,0 +1,13 @@
+// 후보: E1H - early1-hidden 단독(이은샘 조건 재현)
+// 실험 때 사용한 코드 그대로다. 저장소 밖 임시 폴더에서 BaselineCommander를 상속해 컴파일했고, 두 선택 메서드의 구조는 MyCommander와 같다.
+// 상속(extends)한 부모 후보가 있으면 함께 적었다. .txt 확장자라 컴파일되지 않는다.
+
+// Combination candidates (scratch only).
+class E1H extends BaselineCommander {
+    @Override protected RunnerAction chooseRunner(Unit u, RunnerFacts f) {
+        if (f.evading() && f.nearestVisibleSeeker() == -1 && f.safeTicks() >= 1)
+            return f.rescueAssigned() ? RunnerAction.RESCUE : RunnerAction.COLLECT;
+        if (f.evading()) return RunnerAction.EVADE;
+        return f.rescueAssigned() ? RunnerAction.RESCUE : RunnerAction.COLLECT;
+    }
+}

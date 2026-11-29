@@ -1,0 +1,23 @@
+run 20261129-000450 | evaluation@742399b|MyCommander:74e7becb | 16 matches | seeds=custom(8) threads=4
+seed=20261116 rush(A) vs rescue: WIN 64:59 tick=360 TICK_LIMIT_SCORE
+seed=20261116 rush(B) vs rescue: LOSS 149:187 tick=360 TICK_LIMIT_SCORE
+seed=7 rush(A) vs rescue: LOSS 62:66 tick=360 TICK_LIMIT_SCORE
+seed=7 rush(B) vs rescue: LOSS 61:66 tick=360 TICK_LIMIT_SCORE
+seed=8 rush(A) vs rescue: LOSS 61:65 tick=360 TICK_LIMIT_SCORE
+seed=8 rush(B) vs rescue: DRAW 63:63 tick=360 TICK_LIMIT_TIE
+seed=9 rush(A) vs rescue: LOSS 52:63 tick=360 TICK_LIMIT_SCORE
+seed=9 rush(B) vs rescue: WIN 76:58 tick=360 TICK_LIMIT_SCORE
+seed=11 rush(A) vs rescue: WIN 32:30 tick=360 TICK_LIMIT_SCORE
+seed=11 rush(B) vs rescue: WIN 34:28 tick=360 TICK_LIMIT_SCORE
+seed=15 rush(A) vs rescue: WIN 30:26 tick=360 TICK_LIMIT_SCORE
+seed=15 rush(B) vs rescue: LOSS 29:46 tick=258 ALL_JAILED
+seed=21 rush(A) vs rescue: LOSS 85:86 tick=360 TICK_LIMIT_SCORE
+seed=21 rush(B) vs rescue: WIN 75:61 tick=360 TICK_LIMIT_SCORE
+seed=42 rush(A) vs rescue: LOSS 36:52 tick=360 TICK_LIMIT_SCORE
+seed=42 rush(B) vs rescue: WIN 56:39 tick=360 TICK_LIMIT_SCORE
+
+opponent   games  win draw loss win_rate   me_avg  opp_avg  diff_avg
+rescue        16    7    1    8    0.438    60.31    62.19     -1.88
+ALL           16    7    1    8    0.438    60.31    62.19     -1.88
+Saved: results\evaluation\seungbin\dev\dev-rush_20261129-000450_matches.csv
+       results\evaluation\seungbin\dev\dev-rush_20261129-000450_summary.csv

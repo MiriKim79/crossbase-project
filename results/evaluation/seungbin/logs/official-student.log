@@ -1,0 +1,74 @@
+run 20261129-000551 | evaluation@742399b|MyCommander:74e7becb | 64 matches | seeds=custom(8) threads=4
+seed=1166606310 student(A) vs combined: LOSS 26:38 tick=186 ALL_JAILED
+seed=1166606310 student(B) vs combined: LOSS 7:30 tick=131 ALL_JAILED
+seed=340094679 student(A) vs combined: WIN 39:26 tick=159 ALL_JAILED
+seed=340094679 student(B) vs combined: LOSS 32:50 tick=202 ALL_JAILED
+seed=1700106527 student(A) vs combined: LOSS 34:65 tick=229 ALL_JAILED
+seed=1700106527 student(B) vs combined: LOSS 20:34 tick=139 ALL_JAILED
+seed=577322294 student(A) vs combined: LOSS 67:96 tick=353 ALL_JAILED
+seed=577322294 student(B) vs combined: LOSS 30:45 tick=360 TICK_LIMIT_SCORE
+seed=166500606 student(A) vs combined: LOSS 4:18 tick=51 ALL_JAILED
+seed=166500606 student(B) vs combined: LOSS 15:35 tick=164 ALL_JAILED
+seed=106202069 student(A) vs combined: LOSS 12:17 tick=82 ALL_JAILED
+seed=106202069 student(B) vs combined: LOSS 42:86 tick=360 TICK_LIMIT_SCORE
+seed=1702301423 student(A) vs combined: LOSS 43:60 tick=267 ALL_JAILED
+seed=1702301423 student(B) vs combined: LOSS 15:36 tick=207 ALL_JAILED
+seed=1991201593 student(A) vs combined: LOSS 29:30 tick=360 TICK_LIMIT_SCORE
+seed=1991201593 student(B) vs combined: LOSS 19:34 tick=202 ALL_JAILED
+seed=1166606310 student(A) vs pressure: LOSS 33:56 tick=242 ALL_JAILED
+seed=1166606310 student(B) vs pressure: LOSS 5:26 tick=63 ALL_JAILED
+seed=340094679 student(A) vs pressure: LOSS 18:42 tick=202 ALL_JAILED
+seed=340094679 student(B) vs pressure: WIN 47:36 tick=170 ALL_JAILED
+seed=1700106527 student(A) vs pressure: LOSS 42:52 tick=360 TICK_LIMIT_SCORE
+seed=1700106527 student(B) vs pressure: LOSS 19:37 tick=161 ALL_JAILED
+seed=577322294 student(A) vs pressure: LOSS 17:39 tick=226 ALL_JAILED
+seed=577322294 student(B) vs pressure: LOSS 27:40 tick=221 ALL_JAILED
+seed=166500606 student(A) vs pressure: LOSS 6:23 tick=360 TICK_LIMIT_SCORE
+seed=166500606 student(B) vs pressure: LOSS 14:33 tick=112 ALL_JAILED
+seed=106202069 student(A) vs pressure: LOSS 42:48 tick=331 ALL_JAILED
+seed=106202069 student(B) vs pressure: LOSS 16:40 tick=169 ALL_JAILED
+seed=1702301423 student(A) vs pressure: LOSS 18:54 tick=329 ALL_JAILED
+seed=1702301423 student(B) vs pressure: LOSS 17:43 tick=189 ALL_JAILED
+seed=1991201593 student(A) vs pressure: LOSS 22:36 tick=149 ALL_JAILED
+seed=1991201593 student(B) vs pressure: LOSS 36:53 tick=287 ALL_JAILED
+seed=1166606310 student(A) vs rush: LOSS 15:47 tick=205 ALL_JAILED
+seed=1166606310 student(B) vs rush: LOSS 30:66 tick=360 TICK_LIMIT_SCORE
+seed=340094679 student(A) vs rush: LOSS 27:43 tick=360 TICK_LIMIT_SCORE
+seed=340094679 student(B) vs rush: LOSS 36:61 tick=360 TICK_LIMIT_SCORE
+seed=1700106527 student(A) vs rush: LOSS 11:35 tick=154 ALL_JAILED
+seed=1700106527 student(B) vs rush: LOSS 34:60 tick=280 ALL_JAILED
+seed=577322294 student(A) vs rush: LOSS 13:55 tick=260 ALL_JAILED
+seed=577322294 student(B) vs rush: LOSS 23:60 tick=360 TICK_LIMIT_SCORE
+seed=166500606 student(A) vs rush: LOSS 13:48 tick=131 ALL_JAILED
+seed=166500606 student(B) vs rush: LOSS 38:69 tick=360 TICK_LIMIT_SCORE
+seed=106202069 student(A) vs rush: LOSS 21:33 tick=360 TICK_LIMIT_SCORE
+seed=106202069 student(B) vs rush: LOSS 22:59 tick=237 ALL_JAILED
+seed=1702301423 student(A) vs rush: LOSS 39:73 tick=360 TICK_LIMIT_SCORE
+seed=1702301423 student(B) vs rush: LOSS 38:65 tick=360 TICK_LIMIT_SCORE
+seed=1991201593 student(A) vs rush: LOSS 34:64 tick=360 TICK_LIMIT_SCORE
+seed=1991201593 student(B) vs rush: LOSS 15:44 tick=190 ALL_JAILED
+seed=1166606310 student(A) vs rescue: WIN 40:34 tick=225 ALL_JAILED
+seed=1166606310 student(B) vs rescue: LOSS 23:59 tick=289 ALL_JAILED
+seed=340094679 student(A) vs rescue: LOSS 36:64 tick=360 TICK_LIMIT_SCORE
+seed=340094679 student(B) vs rescue: LOSS 21:59 tick=282 ALL_JAILED
+seed=1700106527 student(A) vs rescue: LOSS 11:35 tick=154 ALL_JAILED
+seed=1700106527 student(B) vs rescue: LOSS 38:50 tick=360 TICK_LIMIT_SCORE
+seed=577322294 student(A) vs rescue: LOSS 13:55 tick=260 ALL_JAILED
+seed=577322294 student(B) vs rescue: LOSS 40:70 tick=360 TICK_LIMIT_SCORE
+seed=166500606 student(A) vs rescue: LOSS 36:73 tick=360 TICK_LIMIT_SCORE
+seed=166500606 student(B) vs rescue: LOSS 30:73 tick=306 ALL_JAILED
+seed=106202069 student(A) vs rescue: LOSS 38:75 tick=360 TICK_LIMIT_SCORE
+seed=106202069 student(B) vs rescue: LOSS 25:56 tick=304 ALL_JAILED
+seed=1702301423 student(A) vs rescue: LOSS 37:57 tick=360 TICK_LIMIT_SCORE
+seed=1702301423 student(B) vs rescue: LOSS 16:36 tick=156 ALL_JAILED
+seed=1991201593 student(A) vs rescue: LOSS 35:63 tick=360 TICK_LIMIT_SCORE
+seed=1991201593 student(B) vs rescue: LOSS 15:44 tick=190 ALL_JAILED
+
+opponent   games  win draw loss win_rate   me_avg  opp_avg  diff_avg
+combined      16    1    0   15    0.063    27.13    43.75    -16.63
+pressure      16    1    0   15    0.063    23.69    41.13    -17.44
+rush          16    0    0   16    0.000    25.56    55.13    -29.56
+rescue        16    1    0   15    0.063    28.38    56.44    -28.06
+ALL           64    3    0   61    0.047    26.19    49.11    -22.92
+Saved: results\evaluation\seungbin\official\official-student_20261129-000551_matches.csv
+       results\evaluation\seungbin\official\official-student_20261129-000551_summary.csv

@@ -1,0 +1,11 @@
+// 후보: S1 - 술래 역할 분담 S1
+// 실험 때 사용한 코드 그대로다. 저장소 밖 임시 폴더에서 BaselineCommander를 상속해 컴파일했고, 두 선택 메서드의 구조는 MyCommander와 같다.
+// 상속(extends)한 부모 후보가 있으면 함께 적었다. .txt 확장자라 컴파일되지 않는다.
+
+class S1 extends BaselineCommander {
+    @Override protected SeekerAction chooseSeeker(Unit u, SeekerFacts f) {
+        if (!f.targetVisible()) return SeekerAction.SEARCH;
+        if (u.id() % 5 == 1) return SeekerAction.PURSUE;
+        return f.interceptAvailable() ? SeekerAction.INTERCEPT : SeekerAction.PURSUE;
+    }
+}
