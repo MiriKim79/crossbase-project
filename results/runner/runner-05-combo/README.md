@@ -101,8 +101,8 @@ return facts.rescueAssigned() ? RunnerAction.RESCUE : RunnerAction.COLLECT;
 | 비고 | 4번 도망자는 구출 담당도 조심형도 아니고, 회피 중도 아니라서 ①②③ 어느 조건에도 해당하지 않는다. 첫 분기 전까지(combo-r8c1/combo-all은 54틱, combo-r8h는 69틱까지) 모든 도망자의 선택이 기존판과 같았다 |
 
 ### 4-3. 행동 비교 스크린샷
-- 경로: 별도 촬영하지 않음 — 첫 분기 장면이 runner-03(55틱), runner-02(70틱)의 장면과 같으므로 그 스크린샷을 함께 쓴다
-- 설명: `screenshots/runner-03-*-seed20261116-t55.png`(combo-r8c1/combo-all), `screenshots/runner-02-*-seed20261116-t70.png`(combo-r8h)
+- 경로: 미촬영 — 대표 장면은 runner-01(회피 시작), runner-04(구출 포기)의 스크린샷을 참고한다
+- 설명: 첫 분기 장면이 runner-03(55틱, combo-r8c1/combo-all)과 runner-02(70틱, combo-r8h)의 장면과 같다. 촬영 방법은 각 보고서의 4-3을 따른다.
 
 ## 5. 실험 결과표
 

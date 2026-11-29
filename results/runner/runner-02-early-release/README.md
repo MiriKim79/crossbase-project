@@ -90,8 +90,8 @@ return facts.rescueAssigned() ? RunnerAction.RESCUE : RunnerAction.COLLECT;
 | 비고 | 술래가 가까이 있는 동안(`safeTicks=0`)에는 회피를 풀지 않는다. 첫 분기 전까지(early1은 58틱, early2는 59틱, early1-hidden은 69틱까지) 모든 도망자의 선택이 기존판과 같았다 |
 
 ### 4-3. 행동 비교 스크린샷
-- 경로: `screenshots/runner-02-before-seed20261116-t70.png` (기존판), `screenshots/runner-02-after-seed20261116-t70.png` (early1-hidden) — 촬영 예정
-- 설명: 4-1의 early1-hidden 장면이다. 웹 화면에서 A팀 MyCommander, B팀 수집형, 시드 20261116으로 70~71틱을 캡처한다. 기존판에서는 id 2 도망자가 오른쪽(25,5)으로, 수정판에서는 왼쪽(23,5)으로 움직인다.
+- 경로: 미촬영 — 대표 장면은 runner-01(회피 시작), runner-04(구출 포기)의 스크린샷을 참고한다
+- 설명: 촬영한다면 4-1의 early1-hidden 장면이다. 웹 화면에서 A팀 MyCommander, B팀 수집형, 시드 20261116으로 71틱을 분할 관전으로 보면, A팀 카드 제출 목적지가 기존판 `A팀 도망자 1 -> [2층 25, 5]`, 수정판 `A팀 도망자 1 -> [2층 23, 5]`로 달라진다 (id 2 도망자는 화면에서 "A팀 도망자 1").
 
 ## 5. 실험 결과표
 

@@ -91,8 +91,13 @@ return facts.rescueAssigned() ? RunnerAction.RESCUE : RunnerAction.COLLECT;
 | 비고 | 술래가 안 보이면 구출을 그대로 진행한다. 구출 담당이 아닌 도망자는 조건을 확인하지 않는다. 80경기 중 결과가 베이스라인과 완전히 같은 경기가 rescue-evade6 51경기, rescue-evade8 35경기, rescue-collect6 58경기다. 조건이 걸리는 장면 자체가 드물다 |
 
 ### 4-3. 행동 비교 스크린샷
-- 경로: `screenshots/runner-04-before-seed20261116-t104.png` (기존판), `screenshots/runner-04-after-seed20261116-t104.png` (rescue-evade6) — 촬영 예정
-- 설명: 4-1의 rescue-evade6 장면이다. 웹 화면에서 A팀 MyCommander, B팀 협동형, 시드 20261116으로 104~105틱을 캡처한다. 기존판에서는 id 4 도망자가 감옥 쪽 위(7,13)로, 수정판에서는 오른쪽(8,14)으로 움직인다.
+- 경로: `screenshots/runner-04-before-seed20261116-t104.png` (기존판), `screenshots/runner-04-after-seed20261116-t104.png` (rescue-evade6)
+- 설명: 4-1의 rescue-evade6 장면이다. 웹 화면에서 A팀 MyCommander, B팀 협동형, 시드 20261116으로 105틱을 분할 관전(A팀 시야)으로 캡처했다. 화면에서 id 4 도망자는 "A팀 도망자 3", id 6 술래는 "B팀 술래 2"로 표시된다.
+- 아래 A팀 카드("104틱 관측/명령 -> 105틱 결과")에서 두 판의 차이를 확인할 수 있다. 아군 위치(`A팀 도망자 3 [1층 7, 14]`, `A팀 도망자 1 [2층 11, 8] (감금)`)와 관측한 적(`B팀 술래 2 [1층 2, 13]` 등)은 두 판이 같다. 도망자 1이 갇혀 있어 도망자 3이 구출 담당이다. 제출 목적지만 기존판 `A팀 도망자 3 -> [1층 7, 13]`(감옥 쪽), 수정판 `A팀 도망자 3 -> [1층 8, 14]`(술래 반대쪽)으로 다르다!
+
+| 기존판 | 수정판 (rescue-evade6) |
+|---|---|
+| ![기존판 105틱](../../../screenshots/runner-04-before-seed20261116-t104.png) | ![rescue-evade6 105틱](../../../screenshots/runner-04-after-seed20261116-t104.png) |
 
 ## 5. 실험 결과표
 
