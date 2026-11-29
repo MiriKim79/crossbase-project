@@ -1,0 +1,15 @@
+/** Practice file: edit the conditions in the two choice methods, not the six provided actions. */
+public class MyCommander extends BaselineCommander {
+    @Override protected SeekerAction chooseSeeker(Unit unit, SeekerFacts facts) {
+        if (!facts.targetVisible()) return SeekerAction.SEARCH;
+        return facts.interceptAvailable() ? SeekerAction.INTERCEPT : SeekerAction.PURSUE;
+    }
+
+    @Override protected RunnerAction chooseRunner(Unit unit, RunnerFacts facts) {
+        // 변경: 구출 담당이어도 술래가 6칸 이내에 보이면 구출을 포기하고 회피
+        int d = facts.nearestVisibleSeeker();
+        if (facts.rescueAssigned() && d >= 0 && d <= 6) return RunnerAction.EVADE;
+        if (facts.evading()) return RunnerAction.EVADE;
+        return facts.rescueAssigned() ? RunnerAction.RESCUE : RunnerAction.COLLECT;
+    }
+}

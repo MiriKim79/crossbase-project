@@ -1,0 +1,19 @@
+/** Practice file: edit the conditions in the two choice methods, not the six provided actions. */
+public class MyCommander extends BaselineCommander {
+    @Override protected SeekerAction chooseSeeker(Unit unit, SeekerFacts facts) {
+        if (!facts.targetVisible()) return SeekerAction.SEARCH;
+        return facts.interceptAvailable() ? SeekerAction.INTERCEPT : SeekerAction.PURSUE;
+    }
+
+    @Override protected RunnerAction chooseRunner(Unit unit, RunnerFacts facts) {
+        // 변경: 역할 나누기. 팀 안 번호(id % 5) 2·3·4가 도망자다.
+        // 2번 조심형(술래 6칸 이내 회피), 3번 복귀형(술래가 안 보이면 1틱 만에 회피 해제), 4번 기존 조건
+        int d = facts.nearestVisibleSeeker();
+        int role = unit.id() % 5;
+        if (role == 2 && d >= 0 && d <= 6) return RunnerAction.EVADE;
+        if (role == 3 && facts.evading() && d == -1 && facts.safeTicks() >= 1)
+            return facts.rescueAssigned() ? RunnerAction.RESCUE : RunnerAction.COLLECT;
+        if (facts.evading()) return RunnerAction.EVADE;
+        return facts.rescueAssigned() ? RunnerAction.RESCUE : RunnerAction.COLLECT;
+    }
+}

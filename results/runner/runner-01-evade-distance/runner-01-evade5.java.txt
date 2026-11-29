@@ -1,0 +1,14 @@
+/** Practice file: edit the conditions in the two choice methods, not the six provided actions. */
+public class MyCommander extends BaselineCommander {
+    @Override protected SeekerAction chooseSeeker(Unit unit, SeekerFacts facts) {
+        if (!facts.targetVisible()) return SeekerAction.SEARCH;
+        return facts.interceptAvailable() ? SeekerAction.INTERCEPT : SeekerAction.PURSUE;
+    }
+
+    @Override protected RunnerAction chooseRunner(Unit unit, RunnerFacts facts) {
+        int d = facts.nearestVisibleSeeker();
+        if (d >= 0 && d <= 5) return RunnerAction.EVADE;   // 변경: 술래 5칸 이내면 회피
+        if (facts.evading()) return RunnerAction.EVADE;
+        return facts.rescueAssigned() ? RunnerAction.RESCUE : RunnerAction.COLLECT;
+    }
+}

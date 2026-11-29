@@ -1,0 +1,57 @@
+run 20261129-000358 | evaluation@742399b|MyCommander:74e7becb | 48 matches | seeds=custom(8) threads=4
+seed=20261116 combined(A) vs pressure: LOSS 58:61 tick=360 TICK_LIMIT_SCORE
+seed=20261116 combined(B) vs pressure: LOSS 42:50 tick=360 TICK_LIMIT_SCORE
+seed=7 combined(A) vs pressure: WIN 63:58 tick=360 TICK_LIMIT_SCORE
+seed=7 combined(B) vs pressure: WIN 45:37 tick=319 ALL_JAILED
+seed=8 combined(A) vs pressure: WIN 41:38 tick=360 TICK_LIMIT_SCORE
+seed=8 combined(B) vs pressure: LOSS 54:55 tick=360 TICK_LIMIT_SCORE
+seed=9 combined(A) vs pressure: WIN 66:65 tick=360 TICK_LIMIT_SCORE
+seed=9 combined(B) vs pressure: WIN 70:69 tick=360 TICK_LIMIT_SCORE
+seed=11 combined(A) vs pressure: WIN 58:47 tick=360 TICK_LIMIT_SCORE
+seed=11 combined(B) vs pressure: LOSS 50:51 tick=360 TICK_LIMIT_SCORE
+seed=15 combined(A) vs pressure: DRAW 59:59 tick=360 TICK_LIMIT_TIE
+seed=15 combined(B) vs pressure: WIN 25:12 tick=102 ALL_JAILED
+seed=21 combined(A) vs pressure: LOSS 60:69 tick=360 TICK_LIMIT_SCORE
+seed=21 combined(B) vs pressure: WIN 34:20 tick=108 ALL_JAILED
+seed=42 combined(A) vs pressure: WIN 70:63 tick=360 TICK_LIMIT_SCORE
+seed=42 combined(B) vs pressure: LOSS 6:26 tick=360 TICK_LIMIT_SCORE
+seed=20261116 combined(A) vs rush: LOSS 75:96 tick=360 TICK_LIMIT_SCORE
+seed=20261116 combined(B) vs rush: LOSS 63:74 tick=360 TICK_LIMIT_SCORE
+seed=7 combined(A) vs rush: WIN 39:37 tick=360 TICK_LIMIT_SCORE
+seed=7 combined(B) vs rush: LOSS 50:55 tick=360 TICK_LIMIT_SCORE
+seed=8 combined(A) vs rush: LOSS 43:54 tick=360 TICK_LIMIT_SCORE
+seed=8 combined(B) vs rush: LOSS 33:39 tick=360 TICK_LIMIT_SCORE
+seed=9 combined(A) vs rush: LOSS 64:68 tick=360 TICK_LIMIT_SCORE
+seed=9 combined(B) vs rush: LOSS 49:57 tick=360 TICK_LIMIT_SCORE
+seed=11 combined(A) vs rush: LOSS 76:92 tick=360 TICK_LIMIT_SCORE
+seed=11 combined(B) vs rush: DRAW 34:34 tick=360 TICK_LIMIT_TIE
+seed=15 combined(A) vs rush: LOSS 52:61 tick=360 TICK_LIMIT_SCORE
+seed=15 combined(B) vs rush: LOSS 65:81 tick=360 TICK_LIMIT_SCORE
+seed=21 combined(A) vs rush: LOSS 55:59 tick=360 TICK_LIMIT_SCORE
+seed=21 combined(B) vs rush: LOSS 57:71 tick=360 TICK_LIMIT_SCORE
+seed=42 combined(A) vs rush: LOSS 53:54 tick=360 TICK_LIMIT_SCORE
+seed=42 combined(B) vs rush: LOSS 57:61 tick=360 TICK_LIMIT_SCORE
+seed=20261116 combined(A) vs rescue: WIN 56:53 tick=360 TICK_LIMIT_SCORE
+seed=20261116 combined(B) vs rescue: WIN 67:55 tick=348 ALL_JAILED
+seed=7 combined(A) vs rescue: WIN 39:37 tick=360 TICK_LIMIT_SCORE
+seed=7 combined(B) vs rescue: LOSS 84:89 tick=360 TICK_LIMIT_SCORE
+seed=8 combined(A) vs rescue: LOSS 45:53 tick=360 TICK_LIMIT_SCORE
+seed=8 combined(B) vs rescue: LOSS 33:39 tick=360 TICK_LIMIT_SCORE
+seed=9 combined(A) vs rescue: WIN 74:70 tick=360 TICK_LIMIT_SCORE
+seed=9 combined(B) vs rescue: LOSS 36:39 tick=360 TICK_LIMIT_SCORE
+seed=11 combined(A) vs rescue: LOSS 36:46 tick=360 TICK_LIMIT_SCORE
+seed=11 combined(B) vs rescue: DRAW 34:34 tick=360 TICK_LIMIT_TIE
+seed=15 combined(A) vs rescue: LOSS 53:61 tick=360 TICK_LIMIT_SCORE
+seed=15 combined(B) vs rescue: LOSS 43:54 tick=360 TICK_LIMIT_SCORE
+seed=21 combined(A) vs rescue: LOSS 72:79 tick=360 TICK_LIMIT_SCORE
+seed=21 combined(B) vs rescue: LOSS 57:60 tick=360 TICK_LIMIT_SCORE
+seed=42 combined(A) vs rescue: WIN 69:66 tick=360 TICK_LIMIT_SCORE
+seed=42 combined(B) vs rescue: LOSS 45:69 tick=360 TICK_LIMIT_SCORE
+
+opponent   games  win draw loss win_rate   me_avg  opp_avg  diff_avg
+pressure      16    9    1    6    0.563    50.06    48.75      1.31
+rush          16    1    1   14    0.063    54.06    62.06     -8.00
+rescue        16    5    1   10    0.313    52.69    56.50     -3.81
+ALL           48   15    3   30    0.313    52.27    55.77     -3.50
+Saved: results\evaluation\seungbin\dev\dev-combined_20261129-000358_matches.csv
+       results\evaluation\seungbin\dev\dev-combined_20261129-000358_summary.csv

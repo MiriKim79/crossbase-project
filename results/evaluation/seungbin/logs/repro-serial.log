@@ -1,0 +1,9 @@
+run 20261129-000439 | evaluation@742399b|MyCommander:74e7becb | 2 matches | seeds=custom(1) threads=1
+seed=7 student(A) vs rush: LOSS 41:45 tick=360 TICK_LIMIT_SCORE
+seed=7 student(B) vs rush: LOSS 53:86 tick=360 TICK_LIMIT_SCORE
+
+opponent   games  win draw loss win_rate   me_avg  opp_avg  diff_avg
+rush           2    0    0    2    0.000    47.00    65.50    -18.50
+ALL            2    0    0    2    0.000    47.00    65.50    -18.50
+Saved: results\evaluation\seungbin\checks\repro-serial_20261129-000439_matches.csv
+       results\evaluation\seungbin\checks\repro-serial_20261129-000439_summary.csv
